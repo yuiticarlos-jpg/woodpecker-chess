@@ -1,0 +1,3965 @@
+[
+ {
+  "id": 1,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Carl Hamppe",
+  "black": "Wilhelm Steinitz",
+  "event": "Vienna 1860",
+  "fen": "r6r/1pp3k1/1b6/p2P1p2/P1N1pn2/2P2PP1/BP5P/4RR1K b - - 0 30",
+  "line": [
+   "Rxh2+",
+   "Kxh2",
+   "Rh8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "30...Rxh2+! 31.Kxh2 Rh8 mate ✓ Black would have been lost without this resource."
+ },
+ {
+  "id": 2,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "J. Wilson",
+  "event": "London 1862",
+  "fen": "rnb3kr/ppp4p/3b3B/3Pp2n/2BP4/3K1Rp1/PPP3q1/RN1Q4 w - - 0 18",
+  "line": [
+   "Rf8+",
+   "Bxf8",
+   "d6+",
+   "Be6",
+   "Bxe6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18.Rf8+! Bxf8 19.d6+ Be6 20.Bxe6 mate ✓"
+ },
+ {
+  "id": 3,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Serafino Dubois",
+  "event": "London (6) 1862",
+  "fen": "r2q1rk1/pppb1ppp/3b4/4p1P1/4Pn2/2N1B2P/PPPQBP2/2KR3R w - - 0 14",
+  "line": [
+   "Bxf4",
+   "exf4",
+   "e5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "The bishop on d6 is pinned and Steinitz took advantage of that with 14.Bxf4! exf4 15.e5 ✓ which won a piece."
+ },
+ {
+  "id": 4,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Valentine Green",
+  "black": "Wilhelm Steinitz",
+  "event": "London 1864",
+  "fen": "2kr4/1pp4p/1p1r4/5Pp1/1P2q3/2P1R2P/P3KP2/1Q1R4 b - - 0 31",
+  "line": [
+   "Rd2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...Rd2+!-+ ✓ The queen loses its defender."
+ },
+ {
+  "id": 5,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "George Barry",
+  "event": "Dublin (simul) 1865",
+  "fen": "rn1qk2r/ppp2ppp/5n2/2b1p3/2B1P1b1/3P1N2/PPP3PP/RNBQK2R w - - 0 7",
+  "line": [
+   "Bxf7+",
+   "Kxf7",
+   "Nxe5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "7.Bxf7+ Kxf7 8.Nxe5++- ✓ White has won two pawns after 9.Nxg4."
+ },
+ {
+  "id": 6,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "George Fraser",
+  "black": "Wilhelm Steinitz",
+  "event": "Dundee 1867",
+  "fen": "r2k3r/pp1b3p/1qn1p1p1/1B1pPn2/Q7/P4N2/1P1BNPPP/2R3K1 w - - 0 19",
+  "line": [
+   "Rxc6",
+   "bxc6",
+   "Ba5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19.Rxc6! bxc6 20.Ba5+- ✓ White emerges with a queen and a knight for two rooks."
+ },
+ {
+  "id": 7,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Jonathan Baker",
+  "event": "London (simul) 1868",
+  "fen": "2r1k2r/1b1p2q1/p4p2/4p3/PpB1Pp1p/7P/1PPRQPP1/4R1K1 b - - 0 27",
+  "line": [
+   "f3",
+   "Qxf3",
+   "Rxc4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27...f3! The queen is overloaded and White loses the bishop on c4: 28.Qxf3 Rxc4-+ ✓ 27...Rxc4?! 28.Qxc4 f3 29.Qf1² is of course not the way to go."
+ },
+ {
+  "id": 8,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Johannes Minckwitz",
+  "event": "Baden-Baden 1870",
+  "fen": "r3k2r/p1ppbppp/1pn1q3/4P3/2BP2n1/5NB1/1PP1Q1PP/R4K1R b - - 0 18",
+  "line": [
+   "Qxc4",
+   "Qxc4",
+   "Ne3+",
+   "Ke2",
+   "Nxc4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18...Qxc4! There is a fork on e3 coming up: 19.Qxc4 Ne3+ 20.Ke2 Nxc4-+ ✓"
+ },
+ {
+  "id": 9,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Maximilian Fleissig",
+  "event": "Vienna 1873",
+  "fen": "1b6/3n1p2/r1k1p1pp/Pr2P3/1PK2P2/3R4/3B2PP/R7 w - - 0 39",
+  "line": [
+   "Rxd7",
+   "Kxd7",
+   "Kxb5"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "39.Rxd7! White wins back the piece with a winning advantage. 39...Kxd7 39...Rxb4+ captures a pawn, but the a-pawn still decides after: 40.Bxb4 Kxd7 41.Kb5+- ✓ 40.Kxb5+- ✓"
+ },
+ {
+  "id": 10,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Oscar Gelbfuhs",
+  "event": "Vienna 1873",
+  "fen": "2b5/4Q1pp/pp3n1k/3p3q/P2P1P2/BP1B2P1/7P/6K1 w - - 0 34",
+  "line": [
+   "Qxf6+",
+   "gxf6",
+   "Bf8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34.Qxf6+! Black resigned due to: 34...gxf6 35.Bf8 mate ✓"
+ },
+ {
+  "id": 12,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Joseph Blackburne",
+  "black": "Wilhelm Steinitz",
+  "event": "London 1883",
+  "fen": "r1n5/pp2q1kp/2ppr1p1/4p1Q1/8/2N4R/PPP3PP/5RK1 w - - 0 25",
+  "line": [
+   "Qh6+",
+   "Kg8",
+   "Rf8+",
+   "Qxf8",
+   "Qxh7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25.Qh6+! Kg8 26.Rf8+! Qxf8 27.Qxh7 mate ✓"
+ },
+ {
+  "id": 13,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Isidor Gunsberg",
+  "black": "Wilhelm Steinitz",
+  "event": "New York (2) 1890",
+  "fen": "4rrk1/ppp3pp/3p2n1/3Ppqb1/nPP5/6P1/P1NBQP1P/2R1NRK1 b - - 0 18",
+  "line": [
+   "Nc3",
+   "Bxc3",
+   "Bxc1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18...Nc3! The queen can’t move and keep the bishop on d2 defended, and 19.Bxc3 Bxc1-+ ✓ lost an exchange (0-1, 39 moves)."
+ },
+ {
+  "id": 14,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Mikhail Chigorin",
+  "event": "Havana (8) 1892",
+  "fen": "2kr3r/p4pp1/2p4p/4p3/2n4q/1NPPnP1P/PP2Q2P/R1K2B1R b - - 0 20",
+  "line": [
+   "Rxd3",
+   "Bg2",
+   "Qe1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "20...Rxd3! Breaking open the king’s position to close out the game. 21.Bg2 Or 21.Qxd3 Qe1+ ✓ with mate on the next move. 21...Rhd8 There is nothing White can do against the threats to penetrate on d1 or d2. The game ended after: 22.a4 Rd1+ 23.Rxd1 Rxd1+ 24.Qxd1 Nxd1 0-1"
+ },
+ {
+  "id": 15,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Dirk van Foreest",
+  "event": "Haarlem (simul) 1896",
+  "fen": "6k1/5pp1/p1n1r2p/2NQ4/1P1p4/P6P/1B1bqPP1/5RK1 b - - 0 38",
+  "line": [
+   "Qxf1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38...Qxf1+! ✓Steinitz’s previous move, 38.Qc4-d5, was a grave blunder. 39.Kxf1 Re1 mate"
+ },
+ {
+  "id": 16,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Reyne",
+  "event": "Haarlem (simul) 1896",
+  "fen": "r1bqk1nr/pppp3p/2n2p2/b5p1/2BPPp1P/2P2N2/P5P1/RNBQK2R w - - 0 9",
+  "line": [
+   "Nxg5",
+   "fxg5",
+   "Qh5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "9.Nxg5! Not recapturing would be equivalent to resignation, but Black is mated if he takes the knight: 9...fxg5 9...Qe7+- and White won after 26 moves. 10.Qh5+ ✓ Ke7 There are several ways to mate or pick up material. The quickest mate is: 11.Qf7+ Kd6 12.e5+ Nxe5 13.dxe5+ Kxe5 14.Qd5+ Kf6 15.Qxg5 mate"
+ },
+ {
+  "id": 17,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "Falk",
+  "event": "Moscow 1896",
+  "fen": "2kr1bnr/p1ppqp1p/bpn5/1N4p1/P2PPp2/5N2/1PP2KPP/R1BQ1B1R w - - 0 10",
+  "line": [
+   "Nxa7+",
+   "Nxa7",
+   "Bxa6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "10.Nxa7+! White wins an important pawn after: 10...Nxa7 11.Bxa6+ ✓ (1-0, 25 moves)"
+ },
+ {
+  "id": 18,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Wilhelm Steinitz",
+  "black": "T.J.D. Enderle",
+  "event": "Haarlem (simul) 1896",
+  "fen": "rn1qk1nr/ppp2ppp/8/2b1p3/2B1P1b1/5N2/PPPP2PP/RNBQK2R w - - 0 6",
+  "line": [
+   "Bxf7+",
+   "Kxf7",
+   "Nxe5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "6.Bxf7+! Not the only time Steinitz executed this combination. White wins two pawns after: 6...Kxf7 7.Nxe5++- ✓"
+ },
+ {
+  "id": 19,
+  "level": "Easy",
+  "champ": "Steinitz",
+  "white": "Jackson Showalter",
+  "black": "Wilhelm Steinitz",
+  "event": "Vienna 1898",
+  "fen": "1k2r3/2p3p1/p4p2/1p3q1p/1n6/PQ2P3/1P2B2P/2KR4 b - - 0 27",
+  "line": [
+   "Rxe3",
+   "Qxb4",
+   "Rxe2"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "Black is two pawns up, but that doesn’t stop him from being precise: 27...Rxe3! 28.Qxb4 28.Qxe3 Qc2 mate ✓ 28...Rxe2-+ ✓ White resigned five moves later."
+ },
+ {
+  "id": 20,
+  "level": "Easy",
+  "champ": "Lasker",
+  "white": "Emanuel Lasker",
+  "black": "C.R. McBride",
+  "event": "USA (simul) 1902",
+  "fen": "r1bqkbnr/pppp3p/2n2p2/6p1/2BPPp2/5N2/PPP3PP/RNBQK2R w - - 0 6",
+  "line": [
+   "Nxg5",
+   "fxg5",
+   "Qh5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "6.Nxg5! Black cannot take back: 6...fxg5 Black instead allowed a forced mate after 6...h6. 7.Qh5+ ✓ Ke7 8.Qf7+ Kd6 And for instance: 9.e5+ Nxe5 10.Qd5+ Ke7 11.Qxe5 mate"
+ },
+ {
+  "id": 21,
+  "level": "Easy",
+  "champ": "Lasker",
+  "white": "Emanuel Lasker",
+  "black": "E.W. Witchard",
+  "event": "Gloucester (simul) 1908",
+  "fen": "rnbqkbnr/pppp3p/5p2/6p1/4Pp1P/5N2/PPPP2P1/RNBQKB1R w - - 0 5",
+  "line": [
+   "Nxg5",
+   "fxg5",
+   "Qh5+",
+   "Ke7",
+   "Qxg5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "5.Nxg5! fxg5 6.Qh5+ Ke7 7.Qxg5+ ✓ Ke8 8.Qh5+! Imprecise is 8.Qe5+?! Qe7 9.Qxh8 Qxe4++- with some slight counterplay. 8...Ke7 9.Qe5++- White picks up the rook on h8."
+ },
+ {
+  "id": 22,
+  "level": "Easy",
+  "champ": "Lasker",
+  "white": "Carl Hartlaub",
+  "black": "Emanuel Lasker",
+  "event": "Germany 1908",
+  "fen": "rnbqkb1r/pp1p2pp/2p2p2/4p3/2B5/2P2N2/PPP2PPP/R1BQ1RK1 w - - 0 7",
+  "line": [
+   "Nxe5",
+   "fxe5",
+   "Qh5+",
+   "g6",
+   "Qxe5+",
+   "Qe7",
+   "Qxh8"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "7.Nxe5! A surprisingly common theme in Lasker’s games. 7...d5 7...fxe5 8.Qh5+ g6 (8...Ke7 9.Qxe5 mate) 9.Qxe5+ Qe7 10.Qxh8+- ✓ 8.Qh5+ Or just as good is: 8.Re1 fxe5 9.Rxe5+ Kd7 10.Bg5!+- 8...g6 One source gives this game as played in New York 1911, with 8...Ke7 9.Nf7? Qe8? 0-1 (??) as the final moves, none of which makes any sense. 9.Nxg6 hxg6 10.Qxh8 ✓ Or 10.Re1+ first. 10...dxc4 There are many ways to win and you don’t have to decide in advance. Easiest is: 11.Re1+ Kf7 12.Bh6+-"
+ },
+ {
+  "id": 23,
+  "level": "Easy",
+  "champ": "Lasker",
+  "white": "Emanuel Lasker",
+  "black": "Dawid Janowski",
+  "event": "Berlin (1) 1910",
+  "fen": "2r3k1/p3qppp/2pr4/Q2b4/1P2p3/4P3/P3BPPP/2RR2K1 w - - 0 20",
+  "line": [
+   "Rxd5",
+   "Rxd5",
+   "Qxd5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "20.Rxd5! Rxd5 21.Qxd5+- ✓ White has won a piece, since Black cannot recapture."
+ },
+ {
+  "id": 24,
+  "level": "Easy",
+  "champ": "Lasker",
+  "white": "Emanuel Lasker",
+  "black": "Efim Bogoljubov",
+  "event": "Atlantic Ocean 1924",
+  "fen": "6k1/2p3pp/q3pn2/1pp1p3/4P3/1P1P1P2/rNP2P1P/1Q3RK1 w - - 0 19",
+  "line": [
+   "Na4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19.Na4! ✓ The rook is trapped and the c5-pawn is threatened. 19...Ra3 20.Qb2 Lasker played 20.Nxc5± and won after 22 moves, but the text is better. 20...b4 21.Qxe5± Black loses a second pawn."
+ },
+ {
+  "id": 25,
+  "level": "Easy",
+  "champ": "Lasker",
+  "white": "George Thomas",
+  "black": "Emanuel Lasker",
+  "event": "Nottingham 1936",
+  "fen": "8/1p3q1k/2p3pp/4P1r1/8/4Q3/PP5P/3R3K b - - 0 38",
+  "line": [
+   "Rxe5",
+   "Qxe5",
+   "Qf3+",
+   "Kg1",
+   "Qxd1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38...Rxe5! 39.Qxe5 Qf3+ 40.Kg1 Qxd1+ ✓ 41.Kf2 Qd7µ It is probably a theoretical draw, but that does not change the verdict during a game between humans (0-1, 55 moves)."
+ },
+ {
+  "id": 26,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "C.E. Watson",
+  "event": "Schenectady 1909",
+  "fen": "r5k1/1b1n2r1/p3n2q/1p1pPRN1/2pP3P/2P3P1/PPBQ4/5R1K w - - 0 30",
+  "line": [
+   "Rf6",
+   "Nxf6",
+   "Rxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "White has a minor piece less, but can more than make up for it with the following double threat: 30.Rf6! Nxf6 31.Rxf6 ✓ Qh5 32.Bd1 Not necessary, but a luxury White can afford. 32.Nxe6 and 32.Rxe6 are also winning. 32...Qe8 33.Rxe6+- Black is an exchange up, but since he has no chance against all the pawns and an invasion on the kingside, he resigned now."
+ },
+ {
+  "id": 27,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "E.B. Schrader",
+  "event": "Saint Louis (simul) 1909",
+  "fen": "r1b2rk1/p2p1p2/2p5/1p2PPqn/1b1p2N1/1B1P3Q/PPP3PP/R4RK1 w - - 0 23",
+  "line": [
+   "Qxh5",
+   "Qxh5",
+   "Nf6+",
+   "Kh8",
+   "Nxh5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "23.Qxh5! The fork on f6 gains a piece. 23...Qxh5 24.Nf6+ Kh8 25.Nxh5+- ✓"
+ },
+ {
+  "id": 28,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "D.W. Pomeroy",
+  "event": "Saint Louis (simul) 1909",
+  "fen": "r5r1/p1p1k3/3q3B/5p2/4p3/1P6/P1P1QPP1/R4RK1 b - - 0 21",
+  "line": [
+   "Rxg2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "21...Rxg2+! ✓ White resigned, since he is mated after: 22.Kxg2 Rg8+ Or 22...Qg6+. 23.Kh1 Qxh6+ 24.Qh5 Qxh5 mate"
+ },
+ {
+  "id": 29,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "T.A. Carter",
+  "event": "Saint Louis (simul) 1909",
+  "fen": "6rk/p1q2p2/2p1rb1P/1p2pN2/4P1Q1/2PP4/PPB5/2K4R w - - 0 28",
+  "line": [
+   "Qg7+",
+   "Rxg7",
+   "hxg7+",
+   "Kg8",
+   "Rh8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "28.Qg7+! Rxg7 29.hxg7+ Kg8 30.Rh8 mate ✓"
+ },
+ {
+  "id": 30,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Frank Marshall",
+  "event": "New York 1910",
+  "fen": "4q1k1/2r3pp/1p6/8/1b2N3/4R1P1/PP3P1P/R5K1 w - - 0 28",
+  "line": [
+   "Nf6+",
+   "gxf6",
+   "Rxe8+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "28.Nf6+! Black could have resigned here, but continued until move 43. 28...gxf6 29.Rxe8++- ✓"
+ },
+ {
+  "id": 31,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Luis Piazzini",
+  "event": "Buenos Aires 1911",
+  "fen": "4k3/1bp4r/p7/1p1P4/2P3pN/1P2r1P1/1BP2RPK/8 b - - 0 34",
+  "line": [
+   "Rxh4+",
+   "gxh4",
+   "g3+",
+   "Kg1",
+   "gxf2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34...Rxh4+! Black can also start by exchanging on c4. 35.gxh4 g3+ 36.Kg1 gxf2+ ✓ 37.Kxf2-+ Instead of being an exchange up, Black is a rook up."
+ },
+ {
+  "id": 32,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Rasmussen",
+  "event": "Copenhagen (simul) 1911",
+  "fen": "2q4k/5Qp1/4B2p/p1p5/1P6/6PK/r4P1P/8 b - - 0 35",
+  "line": [
+   "Rxf2",
+   "Qxf2",
+   "Qxe6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35...Rxf2! Defending against the double threat and getting a queen ending with two healthy pawns and a safe king. 36.Qxf2 Qxe6+-+ ✓"
+ },
+ {
+  "id": 33,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Will Randolph",
+  "event": "New York 1912",
+  "fen": "5Rnk/pp1q4/7p/3p2rN/3Pp1Q1/2P5/PP5P/6K1 w - - 0 31",
+  "line": [
+   "Qxg5",
+   "hxg5",
+   "Rxg8+",
+   "Kxg8",
+   "Nf6+",
+   "Kf7",
+   "Nxd7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31.Qxg5! 31.Rxg8+ Rxg8 32.Qxg8+ is another way to do the same thing. 31...hxg5 32.Rxg8+ Black resigned since he will be a piece down: 32...Kxg8 33.Nf6+ Kf7 34.Nxd7+- ✓"
+ },
+ {
+  "id": 34,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "F.S. Dunkelsbuhler",
+  "event": "London (simul) 1913",
+  "fen": "r1bq2k1/pp3rpp/2n2b2/3p1p2/3P4/BQPB1N2/P4PPP/R3R1K1 w - - 0 15",
+  "line": [
+   "Qxd5",
+   "Qxd5",
+   "Re8+",
+   "Rf8",
+   "Rxf8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "15.Qxd5!+- Black resigned, as he is mated after: 15...Qxd5 16.Re8+ Rf8 17.Rxf8 mate ✓"
+ },
+ {
+  "id": 35,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Albert Beauregard Hodges",
+  "black": "Jose Raul Capablanca",
+  "event": "New York 1915",
+  "fen": "2r3k1/pb2bp1p/1p2p1p1/8/q1NPP3/3B4/P3QPPP/3R2K1 b - - 0 24",
+  "line": [
+   "Bxe4",
+   "Bxe4",
+   "Rxc4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "24...Bxe4! White’s pieces are overloaded and Black won a pawn after: 25.Bxe4 Rxc4-+ ✓"
+ },
+ {
+  "id": 36,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Einar Michelsen",
+  "event": "New York (simul) 1915",
+  "fen": "6r1/2r1k3/R3p3/p4pPp/1pPK1P2/1P3B1P/P7/8 w - - 0 35",
+  "line": [
+   "Rxe6+",
+   "Kxe6",
+   "Bd5+",
+   "Kd6",
+   "Bxg8"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Rxe6+! Kxe6 36.Bd5+ Kd6 37.Bxg8+- ✓ Black’s rook is unable to fight against the two passed pawns. The final moves were: 37...Re7 38.c5+ Kc6 39.Bd5+ Kb5 40.g6 1-0"
+ },
+ {
+  "id": 37,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "N.N.",
+  "event": "New York 1918",
+  "fen": "r4r1k/pppqNppp/3p1B2/4p3/3nP3/3P1b2/PPPQ1PPP/R4RK1 w - - 0 14",
+  "line": [
+   "Bxg7+",
+   "Kxg7",
+   "Qg5+",
+   "Kh8",
+   "Qf6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "14.Bxg7+! Kxg7 15.Qg5+ Kh8 16.Qf6 mate ✓"
+ },
+ {
+  "id": 38,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "J. Birch",
+  "event": "Glasgow 1919",
+  "fen": "3r2k1/2p2pp1/p1Q2n1p/7q/8/1P1N2P1/P1P2P2/R3K3 b - - 0 31",
+  "line": [
+   "Rxd3",
+   "cxd3",
+   "Qe5+",
+   "Kd2",
+   "Qxa1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...Rxd3! 31...Qh1+?? 32.Qxh1 would be a terrible blunder. The game move wins a piece after: 32.cxd3 Qe5+ 33.Kd2 Qxa1-+ ✓"
+ },
+ {
+  "id": 39,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "G.H. Hadland",
+  "event": "Thornton Heath 1919",
+  "fen": "r1b2rk1/pp3qpp/2p1p3/2Ppb1PP/5B2/3BP3/PP3Q2/2R1K2R w - - 0 21",
+  "line": [
+   "Bxh7+",
+   "Kh8",
+   "g6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "21.Bxh7+! Kh8 Or 21...Kxh7 22.g6++- ✓ with a fork. 22.Bg6 And White won."
+ },
+ {
+  "id": 40,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Milan Vidmar",
+  "event": "London 1922",
+  "fen": "2r2rk1/pQ1n1pp1/1p2p2p/3p4/P2P4/4P2P/1qB2PP1/2R2RK1 w - - 0 22",
+  "line": [
+   "Bh7+",
+   "Kxh7",
+   "Rxc8",
+   "Rxc8",
+   "Qxc8"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22.Bh7+! 22.Qxd7 Rxc2 is equal. 22...Kxh7 23.Rxc8 Rxc8 24.Qxc8+- ✓ White is an exchange up."
+ },
+ {
+  "id": 41,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "W. Malowan",
+  "event": "New York (simul) 1922",
+  "fen": "3k4/p1p2prr/1p5N/3PRPP1/b1P5/4B3/P4K2/8 w - - 0 36",
+  "line": [
+   "f6",
+   "Rg6",
+   "Bf4"
+  ],
+  "tk": 0,
+  "trunc": false,
+  "expl": "36.Nxf7+?! looks like a combination and was played in the game, but Black had 36...Rxf7 37.g6 Rxf5+! 38.Rxf5 Rg7 when he collects the g-pawn with a draw. Instead normal moves give two points. A good choice is 36.f6 Rg6 37.Bf4!+- when Black’s rooks are trapped and he can’t sacrifice the exchange in a good way."
+ },
+ {
+  "id": 42,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "N.N.",
+  "event": "Moscow (simul) 1925",
+  "fen": "r3k2r/pbp2qb1/1pn1p2p/3nP1pQ/3PNp2/2PB4/PP1N1BPP/R4RK1 w - - 0 17",
+  "line": [
+   "Nd6+",
+   "cxd6",
+   "Bg6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "17.Nd6+! Black resigned due to: 17...cxd6 18.Bg6+- ✓"
+ },
+ {
+  "id": 43,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Jacques Mieses",
+  "event": "Bad Kissingen 1928",
+  "fen": "4k3/1r2r1pp/1nR2p2/pp1p4/1N1P2P1/1R2PP2/PP3K1P/8 w - - 0 31",
+  "line": [
+   "Rxb6",
+   "Rxb6",
+   "Nxd5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31.Rxb6! Winning a second pawn. 31...axb4 Or 31...Rxb6 32.Nxd5+- ✓ with a fork. 32.Rxb7 Rxb7 33.Rxb4 1-0 The endgame is hopeless for Black."
+ },
+ {
+  "id": 44,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Arpad Vajda",
+  "event": "Budapest 1929",
+  "fen": "7r/1p3pp1/pn1kb2p/3p4/3N1P1P/PP1BP3/3K2P1/2R5 w - - 0 22",
+  "line": [
+   "Bxa6",
+   "bxa6",
+   "Rc6+",
+   "Ke7",
+   "Rxb6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22.Bxa6! White wins a pawn due to: 22...bxa6 23.Rc6+ Ke7 24.Rxb6+- ✓"
+ },
+ {
+  "id": 45,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Albert Becker",
+  "event": "Karlsbad 1929",
+  "fen": "r3nrk1/1bp2ppp/pp2p3/3q2N1/1b1PNP2/3B2P1/PP2QP1P/2RR2K1 w - - 0 17",
+  "line": [
+   "Nxh7",
+   "Kxh7",
+   "Nf6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "17.Nxh7! f5 Instead 17...Kxh7 can be met by 18.Nf6++- ✓ with a discovered check, or 18.Nc3++-. 18.Nhg5 18.Nxf8 fxe4 19.Bc4 is also winning. In the game, Black resigned due to: 18...fxe4 19.Bxe4 The bishop on b7 is doomed. (White could also go for the king with 19.Bc4+-, forcing Black to give up his queen.)"
+ },
+ {
+  "id": 46,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Manuel Larrea",
+  "event": "Mexico (simul) 1933",
+  "fen": "r1b1k2r/2qp1ppp/ppnbpn2/8/2PNP3/P1N1BP2/1P4PP/2RQKB1R w - - 0 11",
+  "line": [
+   "Ndb5",
+   "axb5",
+   "Nxb5",
+   "Bg3+",
+   "hxg3",
+   "Qxg3+",
+   "Bf2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "11.Ndb5! 11.Ncb5 is the same. 11...axb5 12.Nxb5 Bg3+ Regaining the pawn does little to alleviate the real problems of the black position - his weaknesses on the dark squares (and the b6-pawn) and lack of development. 13.hxg3 Qxg3+ 14.Bf2+- ✓"
+ },
+ {
+  "id": 47,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Vera Menchik",
+  "black": "Jose Raul Capablanca",
+  "event": "Margate 1935",
+  "fen": "4r1k1/6qp/pp4p1/2pP4/4Pp2/1P6/P1R3PP/4Q2K b - - 0 30",
+  "line": [
+   "Rxe4",
+   "Qxe4",
+   "Qa1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "30...Rxe4! 31.Qxe4 Qa1+ ✓ With back-rank mate."
+ },
+ {
+  "id": 48,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Grigory Levenfish",
+  "event": "Moscow 1935",
+  "fen": "2bq1r2/4bpk1/4pp1N/7Q/1p1p4/3B4/PP3PPP/R5K1 w - - 0 25",
+  "line": [
+   "Nxf7",
+   "Rxf7",
+   "Qh7+",
+   "Kf8",
+   "Qh8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25.Nxf7! Rxf7 26.Qh7+! Kf8 27.Qh8 mate ✓"
+ },
+ {
+  "id": 49,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Mikhail Botvinnik",
+  "event": "Moscow 1936",
+  "fen": "r3r1k1/3b2pp/2p5/p1RpPp2/3Q1P2/1q2P1P1/6BP/R5K1 w - - 0 34",
+  "line": [
+   "Rxd5",
+   "cxd5",
+   "Bxd5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34.Rxd5! White wins a pawn, since 34...cxd5 35.Bxd5++- ✓ is a fork."
+ },
+ {
+  "id": 50,
+  "level": "Easy",
+  "champ": "Capablanca",
+  "white": "Jose Raul Capablanca",
+  "black": "Guillermo Vassaux",
+  "event": "Buenos Aires (ol) 1939",
+  "fen": "r3br1k/pp5p/4B1p1/4NpP1/P2Pn3/q1PQ3R/7P/3R2K1 w - - 0 28",
+  "line": [
+   "Rxh7+",
+   "Kxh7",
+   "Qh3+",
+   "Kg7",
+   "Qh6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "28.Rxh7+! Kxh7 29.Qh3+ Kg7 30.Qh6 mate ✓"
+ },
+ {
+  "id": 51,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Sergey Petrov",
+  "event": "corr. 1902",
+  "fen": "5rk1/ppp2ppp/6q1/2b1P3/3r4/2N1BQ1b/PP3PPP/R3R1K1 b - - 0 16",
+  "line": [
+   "Bxg2",
+   "Qg3",
+   "Rg4"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "16...Bxg2! Highlighting the usefulness of the active d4-rook. 17.Qg3 17.Qxg2 Rg4-+ ✓ pins the queen. 17...Rg4 ✓ 18.Bxc5 Rxg3 19.fxg3 Re8-+"
+ },
+ {
+  "id": 52,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Apollon Viakhirev",
+  "black": "Alexander Alekhine",
+  "event": "corr. 1906",
+  "fen": "4r2k/ppp3pp/8/1PPb1p2/3P1P1b/P1Q2p1P/7R/R4KBq b - - 0 35",
+  "line": [
+   "Qg2+",
+   "Rxg2",
+   "fxg2#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35...Qg2+! 36.Rxg2 fxg2 mate ✓"
+ },
+ {
+  "id": 53,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Benjamin Blumenfeld",
+  "black": "Alexander Alekhine",
+  "event": "Moscow (2) 1908",
+  "fen": "3r1b1k/pp4p1/2p1Qp2/5N2/PP2Pp2/2Pq4/5PKP/5R2 b - - 0 31",
+  "line": [
+   "f3+",
+   "Kg1",
+   "Qxf1+",
+   "Kxf1",
+   "Rd1#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...f3+ 32.Kg1 Qxf1+! 33.Kxf1 Rd1 mate ✓"
+ },
+ {
+  "id": 54,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "J. Goldfarb",
+  "black": "Alexander Alekhine",
+  "event": "St Petersburg 1909",
+  "fen": "r1b2rk1/pp4pp/2pb4/3p1pq1/2PP4/1N1BPR2/PPQ3PP/4R1K1 b - - 0 17",
+  "line": [
+   "Bxh2+",
+   "Kxh2",
+   "Qh4+",
+   "Rh3",
+   "Qxe1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "17...Bxh2+! 18.Kxh2 Qh4+ 19.Rh3 Qxe1µ ✓ Undefended pieces..."
+ },
+ {
+  "id": 55,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "B. Lyubimov",
+  "event": "Moscow 1909",
+  "fen": "q6r/1b4bp/4k1p1/1p2Pn2/2pPp1Q1/2P5/1P1N2PP/2B2RK1 w - - 0 21",
+  "line": [
+   "Rxf5",
+   "gxf5",
+   "Qxg7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "White reduces the material deficit from a piece to an exchange with: 21.Rxf5! gxf5 22.Qxg7± ✓ Considering the weak dark squares and exposed king, his position is clearly superior."
+ },
+ {
+  "id": 56,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Stefan Izbinsky",
+  "event": "St Petersburg 1909",
+  "fen": "5rk1/1b1p1ppp/1qr1p3/p2pP3/P4P2/Q2B4/1PP3PP/R4R1K w - - 0 19",
+  "line": [
+   "Bxh7+",
+   "Kxh7",
+   "Qxf8"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19.Bxh7+! Forcing the king to leave the defence of the rook. 19...Kxh7 20.Qxf8+- ✓"
+ },
+ {
+  "id": 57,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "V. Rozanov/N. Tselikov",
+  "black": "Alexander Alekhine",
+  "event": "Moscow 1915",
+  "fen": "5r1k/pp4pp/2p5/8/4n3/5NPQ/P3Bq1P/4R2K b - - 0 27",
+  "line": [
+   "Qxe1+",
+   "Nxe1",
+   "Nf2+",
+   "Kg2",
+   "Nxh3",
+   "Nf3",
+   "Rxf3",
+   "Bxf3",
+   "Ng5"
+  ],
+  "tk": 3,
+  "trunc": false,
+  "expl": "27...Qxe1+! 27...Rxf3 28.Rf1 Qxf1+! (28...Qxe2?? 29.Qc8+ Rf8 30.Qxf8 mate) 29.Bxf1 Nf2+ 30.Kg2 Nxh3 31.Kxf3 Ng5+ is also winning for Black, although it doesn’t look so simple with White’s king active after 32.Kf4 Nf7 33.Kf5 (one point). 28.Nxe1 Nf2+ 29.Kg2 Nxh3 30.Nf3 30.Kxh3 Re8!-+ ✓ 30...Rxf3 Black could also have achieved a winning position by going for the a-pawn, but this is simple. 31.Bxf3 31.Kxf3 Ng1+-+ ✓ 31...Ng5-+ ✓ 0-1"
+ },
+ {
+  "id": 58,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Leifchild Leif-Jones",
+  "black": "Alexander Alekhine",
+  "event": "London (simul) 1923",
+  "fen": "r4rk1/pp2bppp/1qp1p3/4Pb2/Q1P1nB2/2N5/PP1RBPPP/5RK1 w - - 0 15",
+  "line": [
+   "Nxe4",
+   "Bxe4",
+   "c5",
+   "Bxc5",
+   "Qxe4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "15.Nxe4! Bxe4 16.c5 A discovered attack, winning the bishop. 16...Bxc5 17.Qxe4+- ✓"
+ },
+ {
+  "id": 59,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "O. Friedmann",
+  "black": "Alexander Alekhine",
+  "event": "Czechoslovakia 1925",
+  "fen": "2r5/pp1bkp1Q/2nbpq2/3p1p2/3P1Pr1/2NBP1N1/PP4PP/2R2RK1 w - - 0 18",
+  "line": [
+   "Nxf5+",
+   "exf5",
+   "Nxd5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18.Nxf5+! Not 18.Bxf5? Rh4 (18...Rxg3µ) 19.Nh5 Qh8 and Black wins a piece. 18...exf5 Instead Alekhine tried 18...Kf8, but White has several ways to win, for instance 19.Nxd6 Rh4 trapping the queen, but to no avail. 20.Qxf7+ Qxf7 21.Nxf7+- White has won three pawns (1-0, 42 moves). 19.Nxd5++- ✓ It’s a fork."
+ },
+ {
+  "id": 60,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Frederick Yates",
+  "event": "Baden-Baden 1925",
+  "fen": "r1bqr1k1/1p1nbpp1/p1p3p1/3p4/3P1B2/2NBP2P/PP3PP1/2RQ1RK1 w - - 0 15",
+  "line": [
+   "Nxd5",
+   "cxd5",
+   "Bc7"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "15.Nxd5! cxd5? Yates avoided this with 15...Bd6, but after 16.Bxd6 ✓ cxd5+- he had no compensation whatsoever for the lost pawn. 16.Bc7+- ✓ The queen is trapped."
+ },
+ {
+  "id": 61,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Arpad Vajda",
+  "black": "Alexander Alekhine",
+  "event": "Semmering 1926",
+  "fen": "3r2k1/q1p1nppp/p3n3/1pb1p3/4P2N/1PP3PP/PBB1QPK1/7R b - - 0 25",
+  "line": [
+   "Bxf2",
+   "Qxf2",
+   "Qxf2+",
+   "Kxf2",
+   "Rd2+",
+   "Ke3",
+   "Rxc2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25...Bxf2!³ White can’t take back due to: 26.Qxf2? Qxf2+ 27.Kxf2 Rd2+ 28.Ke3 Rxc2-+ ✓"
+ },
+ {
+  "id": 62,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Roberto Grau",
+  "black": "Alexander Alekhine",
+  "event": "San Remo 1930",
+  "fen": "1Q6/p4pkp/3p2p1/3P4/q7/P3rBbP/6P1/5R1K b - - 0 37",
+  "line": [
+   "Rxf3",
+   "gxf3",
+   "Qc2"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "37...Rxf3! 38.gxf3 38.Rxf3 Qd1+ 39.Rf1 Qxf1 mate ✓ 38...Qc2 ✓ 0-1 There is no defence against the mate."
+ },
+ {
+  "id": 63,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Vasic",
+  "event": "Banja Luka (simul) 1931",
+  "fen": "r1bqk2r/p1pn1pp1/1p2pn1p/8/3P4/B1PB4/P1P1QPPP/R3K1NR w - - 0 10",
+  "line": [
+   "Qxe6+",
+   "fxe6",
+   "Bg6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "10.Qxe6+! fxe6 11.Bg6 mate ✓"
+ },
+ {
+  "id": 64,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Rumjancev",
+  "event": "Sarajevo (simul) 1931",
+  "fen": "r2qk2r/1p1b1pp1/p1pBpn1p/2P1N3/1n1P4/3B4/PPQ2PPP/2KR3R w - - 0 19",
+  "line": [
+   "Bg6",
+   "fxg6",
+   "Qxg6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19.Bg6! fxg6 19...Qa5 avoids mate, but Black is completely lost after 20.Bxf7+ Kd8 followed by any decent queen move. 20.Qxg6 mate ✓"
+ },
+ {
+  "id": 65,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Adolf Fink",
+  "black": "Alexander Alekhine",
+  "event": "Pasadena 1932",
+  "fen": "1r2r1k1/p1pbqppp/Q2b1n2/3p4/P2P4/2P5/1P2BPPP/R1B1KN1R b - - 0 14",
+  "line": [
+   "Bb5",
+   "axb5",
+   "Qxe2#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "14...Bb5! 15.axb5 Qxe2 mate ✓"
+ },
+ {
+  "id": 66,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Jobbahazai",
+  "event": "Vienna (simul) 1936",
+  "fen": "1r4k1/pqp2pbp/2Q2np1/1N2p3/8/1P5P/PBP2PP1/3R2K1 w - - 0 20",
+  "line": [
+   "Rd8+",
+   "Bf8",
+   "Qxf6"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "20.Rd8+! 20.Qxb7 Rxb7 21.Bxe5 is also good (White will soon be two pawns up) but only the game move forces resignation. Note that after 20.Qxb7 Rxb7 White should avoid pinning the bishop with 21.Rd8+ Bf8 22.Ba3 since Black can struggle on with: 22...Nd7! Nevertheless, White gets a rook ending a pawn up that looks winning. 20...Bf8 20...Rxd8 21.Qxb7+- ✓ 21.Qxf6+- ✓"
+ },
+ {
+  "id": 67,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Rowena Bruce",
+  "event": "Plymouth 1938",
+  "fen": "rn1qkb1r/pp3p1b/2p1pnpp/4N3/2B4P/6N1/PPPPQPP1/R1B1K2R w - - 0 11",
+  "line": [
+   "Nxf7",
+   "Kxf7",
+   "Qxe6+",
+   "Kg7",
+   "Qf7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "11.Nxf7! Classical destruction of the f7-e6 formation. 11...Kxf7 12.Qxe6+ 1-0 Black foresaw 12...Kg7 13.Qf7 mate ✓"
+ },
+ {
+  "id": 68,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "S. Lopo",
+  "event": "Estoril (simul) 1940",
+  "fen": "3n4/2prR1pk/p2r1p1p/1p5P/5P1P/P1B2K2/1PP5/4R3 w - - 0 31",
+  "line": [
+   "Bxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31.Bxf6!± ✓ White wins a pawn since Black cannot take back on f6."
+ },
+ {
+  "id": 69,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "A. Aragao",
+  "event": "Estoril (simul) 1940",
+  "fen": "6r1/1p2R3/p5k1/2p5/4Nr1P/8/PP5P/6K1 b - - 0 36",
+  "line": [
+   "Rxe4",
+   "Rxe4",
+   "Kf5+",
+   "Kf2",
+   "Kxe4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "36...Rxe4! Finishing off a winning position. 37.Rxe4 Kf5+ 38.Kf2 Kxe4-+ ✓"
+ },
+ {
+  "id": 70,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "Salvatierra",
+  "event": "Madrid (simul) 1941",
+  "fen": "r1b2rk1/ppqnbppp/2p1pn2/3p2B1/2PP4/2NBPN2/PPQ2PPP/R3K2R w - - 0 9",
+  "line": [
+   "Bxh7+",
+   "Nxh7",
+   "Bxe7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "9.Bxh7+ Nxh7 10.Bxe7 ✓ Re8 11.Bh4 dxc4± Alekhine was not worried about giving back the pawn, since he gets a strong centre. If he was worried, he could have started with 9.cxd5±, which is equally strong. (1-0, 40 moves)"
+ },
+ {
+  "id": 71,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "J.M. De Cossio",
+  "event": "San Sebastian (simul) 1944",
+  "fen": "r1b1qrk1/pppp1ppp/1bn3n1/3Np1BQ/2B1P3/3P1N2/PPP2PPP/R3K2R w - - 0 9",
+  "line": [
+   "Nf6+",
+   "gxf6",
+   "Bxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "9.Nf6+! gxf6 10.Bxf6 ✓ 1-0 There is no defence against the mate on g7."
+ },
+ {
+  "id": 72,
+  "level": "Easy",
+  "champ": "Alekhine",
+  "white": "Alexander Alekhine",
+  "black": "M. Ricondo",
+  "event": "Santander (simul) 1945",
+  "fen": "r2qrbk1/1bp2ppp/p2p1n2/2p2NB1/4P3/2N2Q2/PPP2PPP/R3R1K1 w - - 0 14",
+  "line": [
+   "Nh6+",
+   "gxh6",
+   "Bxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "14.Nh6+! gxh6 15.Bxf6+- ✓ White checkmates or wins the queen."
+ },
+ {
+  "id": 73,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Eelke Wiersma",
+  "event": "Amsterdam 1920",
+  "fen": "r4r1k/ppn1NBpp/4b3/4P3/3p1R2/1P6/P1P3PP/R5K1 w - - 0 19",
+  "line": [
+   "Ng6+",
+   "hxg6",
+   "Rh4#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19.Ng6+! hxg6 20.Rh4 mate ✓"
+ },
+ {
+  "id": 74,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Horace Bigelow",
+  "black": "Max Euwe",
+  "event": "Bromley 1920",
+  "fen": "2r2rk1/pp1bnp2/3q1n1Q/3p1P2/4p2N/1BPP4/P1P3PP/R4RK1 b - - 0 18",
+  "line": [
+   "Qxh2+",
+   "Kxh2",
+   "Ng4+",
+   "Kg3",
+   "Nxh6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18...Qxh2+! Exchanging queens and consolidating the material advantage. 19.Kxh2 Ng4+ 20.Kg3 Nxh6-+ ✓"
+ },
+ {
+  "id": 75,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Theodor Gruber",
+  "black": "Max Euwe",
+  "event": "Vienna 1921",
+  "fen": "5rk1/pbp2ppp/qr6/8/5Q2/1PP5/P4PP1/R1B2RK1 b - - 0 19",
+  "line": [
+   "Bxg2",
+   "Kxg2",
+   "Rg6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19...Bxg2! 20.Kxg2 Rg6+-+ ✓ Black wins the queen or the rook on f1."
+ },
+ {
+  "id": 76,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Efim Bogoljubov",
+  "event": "Maehrisch Ostrau 1923",
+  "fen": "r1b2rk1/pp1p1ppp/2n2n2/q7/2P5/P1N2NP1/3QPKBP/R1B4R b - - 0 13",
+  "line": [
+   "Qxc3",
+   "Qxc3",
+   "Ne4+",
+   "Kf1",
+   "Nxc3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "13...Qxc3! 14.Qxc3 Ne4+ Black wins back his sacrificed piece, leaving him a pawn up. 15.Kf1 Nxc3³ ✓"
+ },
+ {
+  "id": 77,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Jacques Davidson",
+  "event": "Amsterdam (1) 1924",
+  "fen": "3Q4/p4pkp/1p3np1/2q5/4p3/4P1N1/PP3PPP/6K1 w - - 0 27",
+  "line": [
+   "Qxf6+",
+   "Kxf6",
+   "Nxe4+",
+   "Ke5",
+   "Nxc5",
+   "bxc5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27.Qxf6+! Kxf6 28.Nxe4+ Ke5 29.Nxc5 bxc5 ✓ The pawn ending is winning, unless Black gets time to collect the queenside pawns. And he doesn’t after: 30.Kf1 (or 30.f3)"
+ },
+ {
+  "id": 78,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Willem Schelfhout",
+  "black": "Max Euwe",
+  "event": "Utrecht 1926",
+  "fen": "3r4/p2q1pkp/1pn1bnp1/2p1p3/P1N1P3/1PP1Q1PP/5PK1/4RBN1 b - - 0 25",
+  "line": [
+   "Nxe4",
+   "Qxe4",
+   "Bd5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25...Nxe4 26.Qxe4 Bd5-+ ✓ If White steps out of the pin with 26.Kh2, there are many moves that keep the pawn: 26...f5, 26...Bd5 or even 26...Nf6 27.Nxe5 Nxe5 28.Qxe5 Bxb3."
+ },
+ {
+  "id": 79,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Birger Rasmusson",
+  "black": "Max Euwe",
+  "event": "London (ol) 1927",
+  "fen": "2kr4/p1p2ppp/3rb3/8/2P5/1R1BR3/P4PPP/5K2 b - - 0 20",
+  "line": [
+   "Rxd3",
+   "Rexd3",
+   "Rxd3",
+   "Rxd3",
+   "Bxc4",
+   "Ke2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "20...Rxd3! 21.Rexd3 Rxd3 Or 21...Bxc4 first makes no difference. 22.Rxd3 Bxc4 23.Ke2-+ ✓ An extra pawn in a pawn ending wins, unless there are some special circumstances."
+ },
+ {
+  "id": 80,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Albert Becker",
+  "black": "Max Euwe",
+  "event": "Hague 1928",
+  "fen": "6k1/3q3p/p1p3pQ/1p1p4/3P2RP/1P3P2/r3r1P1/5R1K b - - 0 31",
+  "line": [
+   "Rxg2",
+   "Rxg2",
+   "Qh3+",
+   "Kg1",
+   "Qxg2#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...Rxg2! 32.Rxg2 Qh3+ 33.Kg1 Qxg2 mate ✓ Or 33...Rxg2 mate."
+ },
+ {
+  "id": 81,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "B. Colin",
+  "black": "Max Euwe",
+  "event": "Bern 1932",
+  "fen": "6k1/6pp/p1p3r1/3p4/P2P1Pq1/1R2PR2/2Q1K1P1/7r b - - 0 32",
+  "line": [
+   "Qxg2+",
+   "Rf2",
+   "Qxf2+",
+   "Kxf2",
+   "Rh2+",
+   "Kf3",
+   "Rxc2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32...Qxg2+ 33.Rf2 Qxf2+! 34.Kxf2 Rh2+ And Black takes the queen: 35.Kf3 Rxc2-+ ✓"
+ },
+ {
+  "id": 82,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Dirk van Foreest",
+  "black": "Max Euwe",
+  "event": "Netherlands 1932",
+  "fen": "1r2nrk1/p1p2pp1/4bb1p/3p4/q4B2/P1PB1Q1P/1P2NPP1/1R1R2K1 b - - 0 18",
+  "line": [
+   "Rxb2",
+   "Rxb2",
+   "Qxd1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18...Rxb2! 19.Rxb2 Qxd1+³ ✓ Black has won a pawn."
+ },
+ {
+  "id": 83,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Alexander Alekhine",
+  "black": "Max Euwe",
+  "event": "Netherlands (23) 1935",
+  "fen": "5rk1/p4ppp/b3p3/2n1N3/Pp2P3/1P1r4/3N1PPP/R2R2K1 b - - 0 24",
+  "line": [
+   "Rxd2",
+   "Rxd2",
+   "Nxb3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "24...Rxd2! 25.Rxd2 Nxb3-+ ✓ The extra pawn is decisive."
+ },
+ {
+  "id": 84,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Efim Bogoljubov",
+  "event": "Bad Nauheim/Stuttgart/Garmisch 1937",
+  "fen": "2r1r2k/p4pp1/2pBnb1p/q1Pp4/3P4/P2R4/2Q1NPPP/3R2K1 b - - 0 26",
+  "line": [
+   "Nxd4",
+   "Rxd4",
+   "Bxd4",
+   "Rxd4",
+   "Qe1#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "26...Nxd4! 26...Bxd4 picks up the pawn, but not the exchange. Black is not clearly winning yet (zero points). 27.Rxd4 Bxd4 White cannot take in any way due to mate on e1: 28.Rxd4 Qe1 mate ✓"
+ },
+ {
+  "id": 85,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Nicolaas Cortlever",
+  "black": "Max Euwe",
+  "event": "Beverwijk 1941",
+  "fen": "r1bn1b1r/pp2k1pp/5p2/1B2p3/5B2/5N2/PPP2PPP/2KR3R w - - 0 13",
+  "line": [
+   "Nxe5",
+   "Ne6",
+   "Nd3"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "13.Nxe5! Ne6 13...fxe5 14.Bg5++- ✓ 14.Nd3!+- ✓ White is not only a pawn up, Black is also far behind in development."
+ },
+ {
+  "id": 86,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Henry Grob",
+  "event": "Zurich 1947",
+  "fen": "2r2rk1/5ppp/p1pp4/2p1n1q1/4P2b/1PN4P/PBPRQPP1/R5K1 b - - 0 21",
+  "line": [
+   "Nf3+",
+   "Qxf3",
+   "Qxd2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "21...Nf3+! Black wins an exchange after: 22.Qxf3 Qxd2-+ ✓"
+ },
+ {
+  "id": 87,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Theo van Scheltinga",
+  "black": "Max Euwe",
+  "event": "Amsterdam 1948",
+  "fen": "8/2q3pk/1p2p2p/2n5/2B5/P3PQ2/5PKP/8 w - - 0 38",
+  "line": [
+   "Bxe6",
+   "Nxe6",
+   "Qf5+",
+   "Kh8",
+   "Qxe6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38.Bxe6! Nxe6 Keeping the knight and setting up a blockade on the e-file was not realistic, since White has an f-pawn as well. 39.Qf5+ Or 39.Qe4+. 39...Kh8 40.Qxe6± ✓ White’s winning chances should be bigger than Black’s drawing chances, although the game ended in a draw."
+ },
+ {
+  "id": 88,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Jan Visser",
+  "black": "Max Euwe",
+  "event": "Baarn 1949",
+  "fen": "r7/3k3p/6p1/N1P2p2/1p2p2P/3bPP2/5KP1/R7 b - - 0 32",
+  "line": [
+   "Rxa5",
+   "Rxa5",
+   "b3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32...Rxa5! 33.Rxa5 b3-+ ✓ White loses the rook."
+ },
+ {
+  "id": 89,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Nicolaas Cortlever",
+  "event": "Amsterdam 1954",
+  "fen": "4rrk1/pp2p3/2pqP1p1/4Rp1p/P2P1n1P/6Q1/1P3PP1/1N1R2K1 b - - 0 25",
+  "line": [
+   "Qxe5",
+   "dxe5",
+   "Ne2+",
+   "Kh2",
+   "Nxg3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25...Qxe5! Removing the defender of the e2-square. 26.dxe5 Ne2+ 27.Kh2 Nxg3-+ ✓"
+ },
+ {
+  "id": 90,
+  "level": "Easy",
+  "champ": "Euwe",
+  "white": "Max Euwe",
+  "black": "Rafael Cintron",
+  "event": "Munich (ol) 1958",
+  "fen": "3r2k1/2q1b2p/ppnpPpp1/2pB4/2P2PPB/PP1R3P/3Q4/6K1 w - - 0 35",
+  "line": [
+   "Bxf6",
+   "Bxf6",
+   "e7+",
+   "Kg7",
+   "exd8=Q"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Bxf6! Bxf6 36.e7+ Kg7 37.exd8=Q+- ✓ Opposite-coloured bishops normally improve the drawing chances of the player who has sacrificed material, but Black did not sacrifice the exchange here - he lost it. And without active pieces, he cannot create anything on the dark squares. Instead White’s active pieces and advantage in terrain give him an even greater advantage."
+ },
+ {
+  "id": 91,
+  "level": "Easy",
+  "champ": "Botvinnik",
+  "white": "C.H.O’D. Alexander",
+  "black": "Mikhail Botvinnik",
+  "event": "Nottingham 1936",
+  "fen": "3r2k1/p1q2pbp/1pn1p1p1/2p5/4P3/4B1P1/PPP1RPBP/2Q4K b - - 0 19",
+  "line": [
+   "Bxb2",
+   "Qxb2",
+   "Rd1+",
+   "Bf1",
+   "Rxf1+",
+   "Kg2",
+   "Rd1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "19...Bxb2! 20.Qxb2 Rd1+ 21.Bf1 Rxf1+ 22.Kg2 Rd1µ ✓ Black has won a pawn (0-1, 35 moves)."
+ },
+ {
+  "id": 92,
+  "level": "Easy",
+  "champ": "Botvinnik",
+  "white": "Andor Lilienthal",
+  "black": "Mikhail Botvinnik",
+  "event": "Moscow 1945",
+  "fen": "1k6/pp3pp1/rr6/3p2Np/2pPnP2/q1P1P2P/P1R3P1/K1QR4 b - - 0 29",
+  "line": [
+   "Nxc3",
+   "Qxa3",
+   "Rxa3"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "29...Nxc3! 30.Qxa3 30.Rxc3 Qxa2 mate ✓ 30...Rxa3-+ ✓ (0-1, 37 moves)"
+ },
+ {
+  "id": 93,
+  "level": "Easy",
+  "champ": "Botvinnik",
+  "white": "Mikhail Botvinnik",
+  "black": "Ludek Pachman",
+  "event": "Moscow 1947",
+  "fen": "r3r1k1/ppp2ppp/2nb1q2/6Rn/2BP4/P1NQBP1P/1P3P2/2KR4 b - - 0 17",
+  "line": [
+   "Rxe3",
+   "Qxe3",
+   "Bf4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "17...Rxe3! 18.Qxe3 Botvinnik played 18.Rxg7+-+ and resigned after 45 moves. 18...Bf4-+ ✓ There is both a fork and a pin."
+ },
+ {
+  "id": 94,
+  "level": "Easy",
+  "champ": "Botvinnik",
+  "white": "Mikhail Botvinnik",
+  "black": "Tigran Petrosian",
+  "event": "Moscow 1966",
+  "fen": "7k/p6p/6p1/2b2b2/2P5/2R1pBP1/P2rR1KP/8 b - - 0 34",
+  "line": [
+   "Be4",
+   "Bxe4",
+   "Rxe2+"
+  ],
+  "tk": 3,
+  "trunc": false,
+  "expl": "34...Be4 White resigned. 35.Bxe4 35.Rxd2 exd2-+ ✓ and the pawn queens, or 35.Rcxe3 Bxe3 36.Rxd2 Bxf3+ 37.Kxf3 Bxd2 ✓ and Black is winning. 35...Rxe2+-+ ✓ The bishop will have to sacrifice itself for the e-pawn."
+ },
+ {
+  "id": 95,
+  "level": "Easy",
+  "champ": "Botvinnik",
+  "white": "Bent Larsen",
+  "black": "Mikhail Botvinnik",
+  "event": "Leiden 1970",
+  "fen": "3q3k/1pp3pp/5p2/1P6/4PQ2/3B2P1/1r3b1P/R6K w - - 0 37",
+  "line": [
+   "Qxc7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "37.Qxc7!+- ✓ White wins two pawns due to the back-rank mate (1-0, 47 moves). 37.e5 also looks promising, as it opens up for an attack against h7, but 37...Rd2! 38.Qf5 g6 39.Qxf6+ Qxf6 40.exf6+- limits White’s advantage to only a winning endgame."
+ },
+ {
+  "id": 96,
+  "level": "Easy",
+  "champ": "Smyslov",
+  "white": "Vassily Smyslov",
+  "black": "Mikhail Govbinder",
+  "event": "Moscow 1967",
+  "fen": "r4rk1/p3qpp1/2p2n2/3pb2p/3Q2B1/1PN1P3/PB3PPP/2R2RK1 w - - 0 16",
+  "line": [
+   "Nxd5",
+   "cxd5",
+   "Qxe5",
+   "Qxe5",
+   "Bxe5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "16.Nxd5! Threatening the queen with check. 16...cxd5 17.Qxe5 Qxe5 18.Bxe5+- ✓ White has won a pawn with a dominant position (1-0, 24 moves)."
+ },
+ {
+  "id": 97,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Shenreder",
+  "black": "Mikhail Tal",
+  "event": "Riga 1951",
+  "fen": "r4rk1/pp1b3p/2p4q/3p1p2/3P2n1/2NBP1PR/PP3PK1/R2Q4 b - - 0 17",
+  "line": [
+   "Qxh3+",
+   "Kxh3",
+   "Nxf2+",
+   "Kg2",
+   "Nxd1",
+   "Rxd1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "17...Qxh3+! 18.Kxh3 Nxf2+ 19.Kg2 Nxd1 20.Rxd1-+ ✓ It’s an exchange and a pawn."
+ },
+ {
+  "id": 98,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "Georgi Tringov",
+  "event": "Munich (ol) 1958",
+  "fen": "r3kr2/1p1b1pp1/p1n1p2p/8/4q3/1N6/PPP1BKPP/R2Q1R2 w - - 0 17",
+  "line": [
+   "Qxd7+",
+   "Kxd7",
+   "Nc5+",
+   "Ke7",
+   "Nxe4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "17.Qxd7+! Kxd7 18.Nc5+ Ke7 19.Nxe4+- ✓"
+ },
+ {
+  "id": 99,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Hector Rossetto",
+  "black": "Mikhail Tal",
+  "event": "Portoroz 1958",
+  "fen": "4r1k1/5p1p/2Qb2p1/3P4/6Pn/2N1B2P/1P3P1q/3R1K2 b - - 0 39",
+  "line": [
+   "Rxe3",
+   "fxe3",
+   "Qg2+",
+   "Ke1",
+   "Nf3#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "39...Rxe3! 40.fxe3 Qg2+ 41.Ke1 Nf3 mate ✓"
+ },
+ {
+  "id": 100,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "Pal Benko",
+  "event": "Amsterdam 1964",
+  "fen": "r1b1k2r/1p3pp1/p3pn2/2p1q1N1/8/1B2P3/PPP1Q2P/2KR3R w - - 0 19",
+  "line": [
+   "Rd8+",
+   "Ke7",
+   "Rxh8"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "19.Rd8+! Ke7 The point is 19...Kxd8 20.Nxf7+ Ke7 21.Nxe5+- ✓. 20.Rxh8+- ✓ The game finished with: 20...Qxg5 21.Qd2 1-0"
+ },
+ {
+  "id": 101,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "Naum Levin",
+  "event": "Poti 1970",
+  "fen": "6k1/1pqrnp2/3p2p1/2pn2b1/P1Q3Pp/2B4P/1PP1RP2/4R1K1 w - - 0 35",
+  "line": [
+   "Qxd5",
+   "Nxd5",
+   "Re8+",
+   "Kh7",
+   "Rh8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Qxd5! Nxd5 The game move 35...Bf4 is of course hopeless as well (1-0, 41 moves). 36.Re8+ Kh7 37.Rh8 mate ✓"
+ },
+ {
+  "id": 102,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Anatoly Shmit",
+  "black": "Mikhail Tal",
+  "event": "Riga 1971",
+  "fen": "6k1/1p3pp1/p7/P2n1PQ1/8/8/1r3r1P/3R3K b - - 0 33",
+  "line": [
+   "Rxh2+",
+   "Kg1",
+   "Rbg2+",
+   "Qxg2",
+   "Rxg2+",
+   "Kxg2",
+   "Ne3+",
+   "Kf3",
+   "Nxd1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "33...Rxh2+! 34.Kg1 Rbg2+! Or 34...Rhg2+. 35.Qxg2 The game went 35.Kf1 Rxg5 0-1. 35...Rxg2+ 36.Kxg2 Ne3+ 37.Kf3 Nxd1-+ ✓"
+ },
+ {
+  "id": 103,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "Nino Kirov",
+  "event": "Novi Sad 1974",
+  "fen": "1r4k1/2qpn1pp/p1p1pr2/2b5/2P2P2/3B4/PP4PP/R1BQ1R1K w - - 0 20",
+  "line": [
+   "Bxh7+",
+   "Kxh7",
+   "Qh5+",
+   "Rh6",
+   "Qxc5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "20.Bxh7+! 20.Qh5 Nf5 21.g4 does not win a piece, and even loses after 21...Rh6. 20...Kxh7 21.Qh5+ Rh6 22.Qxc5± ✓ White has won a pawn, but it is only a flank pawn."
+ },
+ {
+  "id": 104,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "Yrjo Rantanen",
+  "event": "Tallinn 1979",
+  "fen": "1rq1r2k/5Rbp/p2p1p1B/2p1p3/2P1P2Q/1P6/P5PP/3b2K1 w - - 0 27",
+  "line": [
+   "Bxg7+",
+   "Kg8",
+   "Bh8",
+   "Kxf7",
+   "Qxf6+",
+   "Kg8",
+   "Qg7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27.Bxg7+! Kg8 28.Bh8! Kxf7 29.Qxf6+ Kg8 30.Qg7 mate ✓"
+ },
+ {
+  "id": 105,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "Karen Grigorian",
+  "event": "Yerevan 1980",
+  "fen": "5bk1/p2Q1p2/q4p2/4r2p/3pr3/8/PPRRNPPP/5K2 b - - 0 31",
+  "line": [
+   "Rxe2",
+   "Rxe2",
+   "d3",
+   "Rxe5",
+   "dxc2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...Rxe2! 32.Rxe2 d3 33.Rxe5 White resigned after 33.Rc3 dxe2+ 34.Ke1 Bb4. 33...dxc2+-+ ✓ Black gets a second queen."
+ },
+ {
+  "id": 106,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Eduard Meduna",
+  "black": "Mikhail Tal",
+  "event": "Sochi 1986",
+  "fen": "6k1/q4pp1/4p2p/1p1r4/1PpPQ3/r1P1R1P1/4RP1P/6K1 b - - 0 31",
+  "line": [
+   "Rxc3",
+   "Rxc3",
+   "Qa1+",
+   "Kg2",
+   "Qxc3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...Rxc3! 32.Rxc3 Qa1+ 33.Kg2 Qxc3-+ ✓ (0-1, 38 moves)"
+ },
+ {
+  "id": 107,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Mikhail Tal",
+  "black": "M. Conway",
+  "event": "Boston (simul) 1988",
+  "fen": "r2qk2r/pp1n1ppb/2pbpn1p/4N3/2BP1P1P/6N1/PPP1Q1P1/R1B1K2R w - - 0 12",
+  "line": [
+   "Nxf7",
+   "Kxf7",
+   "Qxe6+",
+   "Kf8",
+   "Qf7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "12.Nxf7! Kxf7 12...Qe7 and White won after 30 moves. 13.Qxe6+ Kf8 14.Qf7 mate ✓"
+ },
+ {
+  "id": 108,
+  "level": "Easy",
+  "champ": "Tal",
+  "white": "Soenke Maus",
+  "black": "Mikhail Tal",
+  "event": "Germany 1990",
+  "fen": "1r4k1/5n1p/5qp1/1p6/3Q4/1P4PP/P3rPB1/R2R2K1 b - - 0 28",
+  "line": [
+   "Re1+",
+   "Kh2",
+   "Qxd4",
+   "Rxd4",
+   "Rxa1"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "28...Re1+! 0-1 White resigned due to: 29.Kh2 29.Rxe1 Qxd4-+ ✓ 29...Qxd4 30.Rxd4 Rxa1-+ ✓ The game will appear again later in the book."
+ },
+ {
+  "id": 109,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Alexander Konstantinopolsky",
+  "event": "Moscow 1947",
+  "fen": "r3r1k1/1p5p/p1pqn1p1/3p1p2/PP1P1P2/1Q1RP3/4B1PP/1R4K1 b - - 0 27",
+  "line": [
+   "Nxf4",
+   "exf4",
+   "Rxe2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27...Nxf4! 28.exf4 Rxe2 ✓ Black is clearly better, but White managed to hold (41 moves)."
+ },
+ {
+  "id": 110,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Genrikh Kasparian",
+  "event": "Tbilisi 1949",
+  "fen": "3r2k1/p2r1p2/4b1p1/qPp1R2p/P1p4P/8/5PP1/Q3RBK1 w - - 0 38",
+  "line": [
+   "Bxc4",
+   "Bxc4",
+   "Re8+",
+   "Rxe8",
+   "Rxe8+",
+   "Kh7",
+   "Rh8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38.Bxc4!+- 38.Rxe6 fxe6 39.Bxc4? (39.Rxe6 Kh7=) 39...Qxe1+-+ Black cannot take the bishop due to: 38...Bxc4 38...Rd6 39.Bxe6 was just hopeless (1-0, 41 moves). 39.Re8+ Rxe8 40.Rxe8+ Kh7 41.Rh8 mate ✓"
+ },
+ {
+  "id": 111,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Efim Geller",
+  "event": "Moscow 1950",
+  "fen": "3r2k1/5qpp/pp2r3/2p2b2/nPPp1PP1/P4Q2/3N3P/R3RBK1 b - - 0 28",
+  "line": [
+   "Bxg4",
+   "Qxg4",
+   "Rg6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "28...Bxg4! 29.Qxg4 Petrosian fought on with 29.Qg3-+ but he regretted 28.g4? for sure (0-1, 38 moves). 29...Rg6-+ ✓"
+ },
+ {
+  "id": 112,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Abram Poliak",
+  "black": "Tigran Petrosian",
+  "event": "Moscow 1951",
+  "fen": "6k1/1q1rbpp1/7p/1p1p1P2/1P2p1P1/P1Q5/4B2P/3R2K1 b - - 0 32",
+  "line": [
+   "d4",
+   "Rxd4",
+   "Qb6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32...d4! 33.Rxd4 33.Qe1 d3-+ and the pawn supported by pieces is too strong. 33...Qb6 ✓ 0-1 Or 33...Qa7-+, but not 33...Bf6? 34.Rxd7!µ. If you chose a slower way to advance the pawn on the 32nd move, such as 32...Bf6 or 32...Qa7+, you also get full points."
+ },
+ {
+  "id": 113,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "A. Koliakov",
+  "event": "Moscow 1951",
+  "fen": "2r1b1k1/r1N2p1p/1p2p1pn/p2pP3/1b1P2P1/1P3N1P/P1R2P2/2R2BK1 w - - 0 29",
+  "line": [
+   "Nxd5",
+   "Rxc2",
+   "Nf6+",
+   "Kf8",
+   "Rxc2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "29.Nxd5! 29.Ba6?! Rd8² 29...Rxc2 30.Nf6+ Getting out of Dodge before recapturing the rook. 30...Kf8 31.Rxc2+- ✓ In addition to an extra pawn, White’s pieces are much stronger, for instance the bishop on e8 is dominated (1-0, 33 moves)."
+ },
+ {
+  "id": 114,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Gedeon Barcza",
+  "event": "Saltsjobaden 1952",
+  "fen": "r4rk1/2n1q2p/b1n1p1p1/pp1pPpN1/P1pP1N1P/2P3P1/1P3PB1/R2QR1K1 w - - 0 24",
+  "line": [
+   "Nfxe6",
+   "Nxe6",
+   "Bxd5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "24.Nfxe6!+- There are a few alternatives with the same idea: 24.Ngxe6+- or 24.axb5 Bxb5 25.Ngxe6+-. 24...Nxe6 25.Bxd5+- ✓ Since the c6-knight cannot retreat on account of the a8-rook, White is regaining at least the piece, with a winning position (1-0, 30 moves)."
+ },
+ {
+  "id": 115,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Iivo Nei",
+  "black": "Tigran Petrosian",
+  "event": "Moscow 1960",
+  "fen": "3r1n1k/3P3p/pp3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 33",
+  "line": [
+   "Qg8+",
+   "Kxg8",
+   "Be6+",
+   "Kh8",
+   "Rg8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "33.Qg8+! A magnet sacrifice leading to a quick mate. Black resigned, rather than face: 33...Kxg8 34.Be6+ Kh8 35.Rg8 mate ✓"
+ },
+ {
+  "id": 116,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Boris Spassky",
+  "event": "Moscow (10) 1966",
+  "fen": "6k1/5r1p/p2N4/nppP2q1/2P5/1P2N3/PQ5P/7K w - - 0 30",
+  "line": [
+   "Qh8+",
+   "Kxh8",
+   "Nxf7+",
+   "Kg7",
+   "Nxg5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "30.Qh8+! 30.Nxf7?! Qxe3!² In the game, Black resigned. He is a piece down after: 30...Kxh8 31.Nxf7+ Kg7 32.Nxg5+- ✓"
+ },
+ {
+  "id": 117,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Dragoslav Tomic",
+  "event": "Vinkovci 1970",
+  "fen": "Q7/2r2rpk/2p4p/7N/3PpN2/1p2P3/1K4R1/5q2 w - - 0 39",
+  "line": [
+   "Rxg7+",
+   "Rxg7",
+   "Nf6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "39.Rxg7+! 39.Qe8 eyes the pawn on e4, but wins only because White has the same rook sacrifice later. But not: 39.Nf6+?? Rxf6-+ 39...Rxg7 40.Nf6 mate ✓"
+ },
+ {
+  "id": 118,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Dragoljub Janosevic",
+  "black": "Tigran Petrosian",
+  "event": "Lone Pine 1978",
+  "fen": "6rk/p3p2p/1p2Pp2/2p2P2/2P1nBr1/1P6/P6P/3R1R1K b - - 0 33",
+  "line": [
+   "Rg1+",
+   "Rxg1",
+   "Nf2#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "33...Rg1+! White resigned due to: 34.Rxg1 Nf2 mate ✓"
+ },
+ {
+  "id": 119,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Borislav Ivkov",
+  "event": "Teslic 1979",
+  "fen": "8/pr1r3p/6p1/2p1pk2/3b2N1/1P4P1/P2R1PKP/4R3 w - - 0 35",
+  "line": [
+   "Rxd4",
+   "Rxd4",
+   "Rxe5+",
+   "Kxg4",
+   "f3#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Rxd4! Black resigned as it’s mate: 35...Rxd4 36.Rxe5+ Kxg4 37.f3 mate ✓ Or 37.h3 mate."
+ },
+ {
+  "id": 120,
+  "level": "Easy",
+  "champ": "Petrosian",
+  "white": "Tigran Petrosian",
+  "black": "Ljubomir Ljubojevic",
+  "event": "Niksic 1983",
+  "fen": "r5k1/pp1b2pp/4q3/n7/3Rp3/P7/5QPP/2B2RK1 w - - 0 26",
+  "line": [
+   "Rxe4",
+   "Qxe4",
+   "Qf7+",
+   "Kh8",
+   "Qf8+",
+   "Rxf8",
+   "Rxf8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "26.Rxe4! Qxe4 26...Qg6+- is hopeless for Black when he has lost his only trump, the passed e-pawn (1-0, 28 moves). 27.Qf7+ Kh8 28.Qf8+ Rxf8 29.Rxf8 mate ✓"
+ },
+ {
+  "id": 121,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "John Spencer Purdy",
+  "black": "Boris Spassky",
+  "event": "Antwerp 1955",
+  "fen": "r1bq1rk1/pp2ppbp/2n3p1/2pn4/3p1P2/NP2PN2/PBPPB1PP/3RQRK1 b - - 0 10",
+  "line": [
+   "d3",
+   "Bxg7",
+   "dxe2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "10...d3! The bishop on b2 is en prise and 11.Bxg7 dxe2-+ ✓ is an intermediate move that wins a piece."
+ },
+ {
+  "id": 122,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Yuri Averbakh",
+  "black": "Boris Spassky",
+  "event": "Moscow 1961",
+  "fen": "8/4r1k1/4qp2/1p6/3R4/P1N2QPp/1PP2K1P/4r3 b - - 0 38",
+  "line": [
+   "Rf1+",
+   "Kxf1",
+   "Qe1#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38...Rf1+! Other moves are obviously also winning, but mate-in-two should be seen and played here. 39.Kxf1 Qe1 mate ✓"
+ },
+ {
+  "id": 123,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Mikhail Shofman",
+  "event": "Leningrad 1962",
+  "fen": "2kr3r/pbpq4/1p5p/4PpP1/P2p4/2P2Q2/2P2P2/R1B1KB1R w - - 0 20",
+  "line": [
+   "Ba6",
+   "Bxa6",
+   "Qa8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "20.Ba6! Bxa6 Shofman played 20...c6 but was simply a piece down after 21.Bxb7+. 21.Qa8 mate ✓"
+ },
+ {
+  "id": 124,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Alexander Korelov",
+  "event": "Yerevan 1962",
+  "fen": "8/4r1p1/p2k1p1p/1bNp3P/3P1K2/2P2P2/6P1/1R6 w - - 0 38",
+  "line": [
+   "Nxa6",
+   "Bxa6",
+   "Rb6+",
+   "Kd7",
+   "Rxa6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38.Nxa6! Neatly picking up a pawn due to: 38...Bxa6 39.Rb6+ Kd7 40.Rxa6+- ✓"
+ },
+ {
+  "id": 125,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Zvonko Vranesic",
+  "event": "Amsterdam 1964",
+  "fen": "4kb1r/1br4p/p3p1p1/1p3R2/1n2p3/PNN1B3/1PP3PP/2R3K1 w - - 0 21",
+  "line": [
+   "Rxf8+",
+   "Rxf8",
+   "axb4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "21.Rxf8+! Rxf8 22.axb4+- ✓ The two pieces easily outshine the rook."
+ },
+ {
+  "id": 126,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Borislav Ivkov",
+  "black": "Boris Spassky",
+  "event": "Santa Monica 1966",
+  "fen": "8/4k1p1/1p2pp1p/p6P/2n1PN2/4qPP1/1P4K1/3Q4 b - - 0 36",
+  "line": [
+   "Qxf4",
+   "gxf4",
+   "Ne3+",
+   "Kg3",
+   "Nxd1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "36...Qxf4! There is a fork on e3 coming up. 37.gxf4 Ne3+ 38.Kg3 Nxd1-+ ✓"
+ },
+ {
+  "id": 127,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Viktor Korchnoi",
+  "event": "Kiev 1968",
+  "fen": "8/5r1k/p3Npp1/4p3/3nP3/4QP2/PP2q1P1/1KR5 w - - 0 35",
+  "line": [
+   "Qh6+",
+   "Kxh6",
+   "Rh1#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Qh6+! Korchnoi did not let his opponent execute the mate: 35...Kxh6 36.Rh1 mate ✓ Or 35...Kg8 36.Rc8+ Rf8 37.Rxf8 mate."
+ },
+ {
+  "id": 128,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Robert Hartoch",
+  "black": "Boris Spassky",
+  "event": "Amsterdam 1970",
+  "fen": "3Rb3/6kp/6p1/3P1p2/3q4/Q5PP/P1r1r1B1/6RK b - - 0 32",
+  "line": [
+   "Qxg1+",
+   "Kxg1",
+   "Rxg2+",
+   "Kh1",
+   "Rh2+",
+   "Kg1",
+   "Rcg2+",
+   "Kf1",
+   "Bb5+",
+   "Ke1",
+   "Rh1#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "Black is winning with many moves, but only one is a forced mate: 32...Qxg1+ 33.Kxg1 Rxg2+ 34.Kh1 Rh2+ 35.Kg1 Rcg2+ 36.Kf1 Bb5+ 37.Ke1 Rh1 mate ✓ Or 37...Rg1 mate."
+ },
+ {
+  "id": 129,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Lajos Portisch",
+  "event": "Geneva 1977",
+  "fen": "2r2nk1/p2q1pp1/1p2b2p/3p4/3P1P2/4R1P1/PP1Q3P/1B2R1K1 w - - 0 33",
+  "line": [
+   "f5",
+   "Bxf5",
+   "Re7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "33.f5! Bxf5 34.Re7+- ✓ The queen can no longer defend the bishop."
+ },
+ {
+  "id": 130,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "A. Hoffmann",
+  "event": "Lugano 1982",
+  "fen": "b2r4/p4Brk/1pqp1Qp1/2p2pPp/5P2/3P4/PP5P/2B1RRK1 w - - 0 30",
+  "line": [
+   "Bxg6+",
+   "Rxg6",
+   "Re7+",
+   "Kg8",
+   "Qxg6+",
+   "Kh8",
+   "Qg7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "It’s mate in five moves: 30.Bxg6+! 30.Re2 is winning as well thanks to the continued threat of Bxg6+. 30...Rxg6 31.Re7+ Kg8 32.Qxg6+ Or 32.Qf7+ Kh8 33.Qh7 mate. 32...Kf8 33.Qg7 mate ✓ Or 33.Qf7 mate."
+ },
+ {
+  "id": 131,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Andreas Dueckstein",
+  "event": "Zurich 1984",
+  "fen": "2kn3r/pp1b4/2n1p1p1/q2pP1P1/2pN1P2/P1P3K1/2PB4/R2Q3B b - - 0 29",
+  "line": [
+   "Rxh1",
+   "Qxh1",
+   "Nxd4",
+   "cxd4",
+   "Qxd2"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "29...Rxh1! Black gets two pieces for the rook after: 30.Qxh1 Nxd4 31.cxd4 Qxd2-+ ✓"
+ },
+ {
+  "id": 132,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Zoltan Ribli",
+  "black": "Boris Spassky",
+  "event": "Montpellier 1985",
+  "fen": "7k/8/7P/6K1/6Q1/6P1/7q/8 b - - 0 85",
+  "line": [
+   "Qxh6+",
+   "Kxh6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "85...Qxh6+! 85...Qd2+ is the complicated way to draw (zero points). The queen endgame with g- and h-pawns is generally drawn with the defending king in front of the pawns. It surprised the whole Swedish team when we learned this at the 2016 Olympiad in Baku. However, 85...Qd2+ should lose in a practical game. First, Black has to find 86.Qf4 Qd8+ 87.Qf6+ Kh7! 88.Qxd8 with stalemate. 86.Kxh6 ✓ ½-½ Stalemate! 86.Kf5 keeps the game going, but it’s an easy draw anyway."
+ },
+ {
+  "id": 133,
+  "level": "Easy",
+  "champ": "Spassky",
+  "white": "Boris Spassky",
+  "black": "Marc Santo-Roman",
+  "event": "Montpellier 1991",
+  "fen": "r4rk1/pp5p/2pp4/2n3q1/2b2p1R/2N3P1/PP1QPPB1/2KR4 b - - 0 18",
+  "line": [
+   "Bxa2",
+   "Nxa2",
+   "Nb3+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "18...Bxa2! White is lost due to: 19.Nxa2 Nb3+ ✓"
+ },
+ {
+  "id": 134,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Robert Fischer",
+  "black": "J.S. Bennett",
+  "event": "USA 1957",
+  "fen": "2q4k/p6p/6p1/5p2/5P1P/1Bb2QP1/Pr6/3R2K1 w - - 0 38",
+  "line": [
+   "Rd8+",
+   "Qxd8",
+   "Qxc3+",
+   "Qf6",
+   "Qxf6#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38.Rd8+! Deflection. But not 38.Rc1?? Bd4+-+. 38...Qxd8 39.Qxc3+ Qf6 40.Qxf6 mate ✓"
+ },
+ {
+  "id": 135,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "E. Buerger",
+  "black": "Robert Fischer",
+  "event": "Milwaukee 1957",
+  "fen": "3r2k1/5rbp/pp3np1/3P4/1B1N1R2/8/P5PP/5RK1 b - - 0 26",
+  "line": [
+   "Nxd5",
+   "Ne6",
+   "Bd4+",
+   "Kh1",
+   "Rxf4"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "26...Nxd5! 27.Ne6 27.Rxf7 Bxd4+ 28.Kh1 Nxb4-+ ✓ 27...Nxf4-+ White resigned after: 28.Rxf4 Rxf4 ✓ 0-1"
+ },
+ {
+  "id": 136,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Theodor Ghitescu",
+  "black": "Robert Fischer",
+  "event": "Leipzig (ol) 1960",
+  "fen": "r1bqr1k1/p1p2ppp/3b1n2/2P3B1/8/2NQ1N2/PP3PPP/R4RK1 b - - 0 14",
+  "line": [
+   "Bxh2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "14...Bxh2+! ✓ 0-1 Discovered attack."
+ },
+ {
+  "id": 137,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Samuel Reshevsky",
+  "black": "Robert Fischer",
+  "event": "Los Angeles 1961",
+  "fen": "r4rk1/2p3b1/3p2qp/p1PPp3/4Rn2/P5Q1/3B1NPP/2R3K1 b - - 0 28",
+  "line": [
+   "Qxe4",
+   "Nxe4",
+   "Ne2+",
+   "Kh1",
+   "Nxg3+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "28...Qxe4! 29.Nxe4 Ne2+ 30.Kh1 Nxg3+ ✓ Black should be winning with the extra exchange, but failed to convert (½-½, 57 moves)."
+ },
+ {
+  "id": 138,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Robert Fischer",
+  "black": "S. Purevzhav",
+  "event": "Varna (ol) 1962",
+  "fen": "2rq1rk1/pp3pb1/3p2pB/n4P2/4pP2/1BNQ4/PKP3P1/3R3R w - - 0 21",
+  "line": [
+   "Bxg7",
+   "exd3",
+   "Ne4",
+   "dxc2",
+   "Rh8+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "21.Bxg7! exd3 The game ended after 21...Kxg7 22.Nxe4 when either White’s attack or his extra piece would have been enough on their own. 22.f6 Or 22.Bd4+-. 22...dxc2 23.Rh8 mate ✓"
+ },
+ {
+  "id": 139,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Mario Bertok",
+  "black": "Robert Fischer",
+  "event": "Stockholm 1962",
+  "fen": "rr4k1/1q3p2/4b2p/p2n2p1/2B5/Q3P3/PP1R1PPP/3R2K1 b - - 0 24",
+  "line": [
+   "Nxe3",
+   "Qxe3",
+   "Bxc4"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "24...Nxe3! Black is a piece up, but there is still work to be done. Fischer decided the game on the spot. 25.Qxe3 25.Bxe6 Qxg2 mate ✓ 25...Bxc4-+ ✓ (0-1, 31 moves)"
+ },
+ {
+  "id": 140,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Robert Fischer",
+  "black": "John Fuller",
+  "event": "Bay City 1963",
+  "fen": "3r1rk1/ppp1qpp1/2p1b2p/4P3/3nNQ1P/5N2/PPP2PP1/R4RK1 w - - 0 15",
+  "line": [
+   "Nxd4",
+   "Rxd4",
+   "Nf6+",
+   "Qxf6",
+   "Qxd4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "White exploits Black’s last move (14...Nd4) with a simple discovered attack. 15.Nxd4 15.Nf6+? Qxf6! and White has to play 16.Qxd4³. 15...Rxd4 16.Nf6+! Qxf6 17.Qxd4 ✓ White has a clear advantage and the game ended abruptly after a further blunder by Black: 17...Rd8 18.Qe4 Bd5? 19.Qxd5 1-0"
+ },
+ {
+  "id": 141,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Robert Fischer",
+  "black": "J. Richburg",
+  "event": "Detroit (simul) 1964",
+  "fen": "2brrbk1/2q2p1p/p4np1/1ppPp3/4P3/BP2N1P1/P3QPBP/2RR2K1 w - - 0 22",
+  "line": [
+   "Bxc5",
+   "Bxc5",
+   "b4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22.Bxc5! Bxc5 The game saw 22...Qb8+-. 23.b4+- ✓ Nd7? The only critical move, but it is simply bad: 24.bxc5 Nxc5? 25.Qc2+-"
+ },
+ {
+  "id": 142,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Robert Fischer",
+  "black": "Robert Byrne",
+  "event": "New York 1965",
+  "fen": "r4rk1/ppp1bppp/2N2n2/7q/6b1/2P5/PP1NBPPP/R1B1QRK1 b - - 0 12",
+  "line": [
+   "Bd6",
+   "h3",
+   "Bxe2",
+   "Nd4",
+   "Bxf1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "12...Bd6! Moving the threatened piece out of danger with a dangerous threat. Not 12...bxc6 13.Bxg4= or 12...Bxe2? 13.Nxe7+±. 13.h3 Bxe2 14.Nd4 Bxf1-+ ✓ (0-1, 36 moves)"
+ },
+ {
+  "id": 143,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Robert Fischer",
+  "black": "Svetozar Gligoric",
+  "event": "Zagreb 1970",
+  "fen": "r1nq1n2/3b2k1/p2p1p1R/Pp1Pp1p1/1Pp1P1P1/2P1BPN1/2BQ2K1/8 w - - 0 35",
+  "line": [
+   "Rxf6",
+   "Qxf6",
+   "Nh5+"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "35.Rxf6! Taking the rook loses the queen, so Black resigned. Instead if White had retreated the rook with, for example, 35.Rh3 then he would still have some work to do, although 1-0 does seem the most probable result (no points). 35...Qxf6 35...Kxf6 36.Bxg5++- ✓ 36.Nh5++- ✓"
+ },
+ {
+  "id": 144,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Samuel Reshevsky",
+  "black": "Robert Fischer",
+  "event": "Palma de Mallorca 1970",
+  "fen": "4rbk1/3Q1ppp/3p4/3P4/5q2/B7/P5PP/5RK1 b - - 0 29",
+  "line": [
+   "Qd4+",
+   "Rf2",
+   "Qxf2+"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "29...Qd4+! 29...Qe3+ 30.Rf2 (30.Kh1 Qf2-+) 30...Re7! 31.Qa4 Ra7! will also win. 30.Kh1 30.Rf2 Re1 mate ✓ 30...Qf2!-+ ✓"
+ },
+ {
+  "id": 145,
+  "level": "Easy",
+  "champ": "Fischer",
+  "white": "Svetozar Gligoric",
+  "black": "Robert Fischer",
+  "event": "Palma de Mallorca 1970",
+  "fen": "r1b5/5pk1/1p1p3p/3Pq1p1/PQ2Pn2/5P2/5RPP/3R3K b - - 0 29",
+  "line": [
+   "Nd3",
+   "Qxb6",
+   "Nxf2+"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "29...Nd3! An unexpected fork after White’s last move 29.Rf1-f2?. 30.Qxb6 30.Rxd3 Qa1+ ✓ mating. 30...Nxf2+-+ ✓ Black is a piece up and has the more active heavy pieces. White resigned a few moves later."
+ },
+ {
+  "id": 146,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Vladimir Peresipkin",
+  "black": "Anatoly Karpov",
+  "event": "Rostov on Don 1971",
+  "fen": "6rk/7p/p2Q4/1p2r3/8/4NP1q/PPP4P/5R1K b - - 0 36",
+  "line": [
+   "Qxh2+",
+   "Kxh2",
+   "Rh5#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "36...Qxh2+! The only winning move. 0-1 37.Kxh2 Rh5 mate ✓"
+ },
+ {
+  "id": 147,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Michael Franklin",
+  "event": "Hastings 1972",
+  "fen": "1r2b1k1/R4nqp/4p3/1pR5/1P1P1r2/5N2/1Q2B1P1/6K1 w - - 0 35",
+  "line": [
+   "Rg5",
+   "Qxg5",
+   "Nxg5"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "35.Rg5! Using the fact that the knight on f7 is pinned. 35...Qxg5 35...Nxg5 36.Rxg7+ Kxg7 37.Nxg5+- ✓ and White is up too much material. 36.Nxg5 ✓ Nxg5 37.d5 1-0"
+ },
+ {
+  "id": 148,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Ilkka Saren",
+  "black": "Anatoly Karpov",
+  "event": "Skopje (ol) 1972",
+  "fen": "2rb1qk1/1b4pp/3p4/1P2pr2/2n2PB1/2NQ2P1/P1N4P/R2R2K1 b - - 0 28",
+  "line": [
+   "Bb6+",
+   "Kf1",
+   "Rxf4+",
+   "gxf4",
+   "Qxf4+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "28...Bb6+! The move order 28...Rxf4 doesn’t work as well: 29.Be6+! Kh8 30.Nd5µ Even worse is: 28...Nb2? 29.Qxf5± 29.Kf1 Rxf4+! 30.gxf4 Qxf4+ ✓ 0-1 Black has a mating attack."
+ },
+ {
+  "id": 149,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Viktor Kupreichik",
+  "event": "Moscow 1976",
+  "fen": "8/2b2k1p/pp1P3r/2p3p1/6P1/1P2R2P/5P2/6K1 w - - 0 38",
+  "line": [
+   "Re7+",
+   "Kf8",
+   "dxc7",
+   "Rc6",
+   "Rd7",
+   "Ke8",
+   "Rd8+",
+   "Ke7",
+   "c8=Q",
+   "Rxc8",
+   "Rxc8"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "38.Re7+! The only way to promote the pawn. And not: 38.dxc7? Rc6µ 38...Kf8 38...Kf6 39.dxc7+- ✓ 39.dxc7+- Rc6 40.Rd7 Karpov chose a slower way: 40.Rxh7 Ke8 41.h4+- 40...Ke8 41.Rd8+ Ke7 42.c8=Q Rxc8 43.Rxc8+- ✓"
+ },
+ {
+  "id": 150,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Lajos Portisch",
+  "black": "Anatoly Karpov",
+  "event": "Moscow 1977",
+  "fen": "r3rnk1/1N3ppp/1p6/p1Pp2q1/8/6P1/PP2PPBP/2R1Q1K1 b - - 0 20",
+  "line": [
+   "Rxe2",
+   "Qxe2",
+   "Qxc1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "20...Rxe2! 21.Qxe2 Qxc1+ ✓ Black has opened White’s first rank and won a pawn, leaving him up a full exchange, and winning. The game had a quick finish: 22.Qf1 Qd2 23.cxb6? Rc8 0-1"
+ },
+ {
+  "id": 151,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Mark Taimanov",
+  "event": "Leningrad 1977",
+  "fen": "8/6k1/1P1p2p1/3Ppn2/3q4/8/6PP/rR2QB1K b - - 0 38",
+  "line": [
+   "Ng3+",
+   "hxg3",
+   "Ra8"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38...Ng3+! White resigned in view of 39.hxg3 Ra8! ✓ with mate."
+ },
+ {
+  "id": 152,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Viktor Korchnoi",
+  "black": "Anatoly Karpov",
+  "event": "Baguio City (17) 1978",
+  "fen": "8/7R/2r5/8/P3n3/8/3nk1PP/R5K1 b - - 0 39",
+  "line": [
+   "Nf3+",
+   "gxf3",
+   "Rg6+",
+   "Kh1",
+   "Nf2#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "39...Nf3+! 0-1 Mate is coming up: 40.gxf3 Rg6+ 41.Kh1 Nf2 mate ✓"
+ },
+ {
+  "id": 153,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Efim Geller",
+  "event": "Moscow 1983",
+  "fen": "3rrk2/R4ppB/7p/1p2N1q1/nPbP1p2/2PQ1P2/6PP/4R1K1 w - - 0 31",
+  "line": [
+   "Qxc4",
+   "bxc4",
+   "Rxf7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31.Qxc4! Black resigned instead of permitting: 31...bxc4 32.Rxf7 mate ✓"
+ },
+ {
+  "id": 154,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Simen Agdestein",
+  "event": "Oslo 1984",
+  "fen": "5kr1/5p2/8/1Q1bPp2/8/P5P1/q1rBBK1P/3R4 w - - 0 32",
+  "line": [
+   "Qxd5",
+   "Qxd5",
+   "Bh6+",
+   "Ke7",
+   "Rxd5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32.Qxd5! Move order is important here. 32.Bh6+ Ke7± 33.Rxd5? (33.Qb4+ Kd7 34.Rd2 Rxd2 35.Bxd2 Rg6±) 33...Rxe2+!=, or 32.Qb4+!? Kg7 33.Qh4 Re8!± still with great chances against Black’s exposed king. 32...Qxd5 33.Bh6+ 33.Bb4+? Qc5+= 33...Ke7 34.Rxd5+- ✓ (1-0, 38 moves)"
+ },
+ {
+  "id": 155,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Anthony Miles",
+  "event": "Brussels 1986",
+  "fen": "3rrnk1/1bq2pp1/ppnppb1p/8/2P1PPQ1/1PN2N2/PB4PP/1B1R1R1K w - - 0 26",
+  "line": [
+   "Nd5",
+   "Qe7",
+   "Nc7"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "26.Nd5! 26.Nb5 is a worse variant since the queen can escape to e7, but it still gives a winning advantage: 26...Qe7 27.Bxf6 Qxf6 28.Nxd6+- (full points) 26...Bxb2 26...exd5 27.Bxf6 Ng6 28.Bxd8+- ✓ 27.Nxc7+- ✓ (1-0, 40 moves)"
+ },
+ {
+  "id": 156,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Viktor Gavrikov",
+  "event": "Moscow 1988",
+  "fen": "1n3rk1/p2pQpp1/4q2p/1r6/4B3/4P1P1/P4P1P/2RR2K1 w - - 0 27",
+  "line": [
+   "Bh7+",
+   "Kxh7",
+   "Qxf8"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27.Bh7+! Deflection. 27...Kxh7 28.Qxf8+- ✓ (1-0, 40 moves)"
+ },
+ {
+  "id": 157,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Nigel Short",
+  "event": "Linares (7) 1992",
+  "fen": "4R3/p4pk1/5qpp/1PnP4/3Q3P/6P1/r1r1BPK1/3R4 w - - 0 39",
+  "line": [
+   "Rg8+",
+   "Kxg8",
+   "Qxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "39.Rg8+! Deflection. 39...Kxg8 40.Qxf6 ✓ (1-0, 45 moves)"
+ },
+ {
+  "id": 158,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Alexander Chernin",
+  "black": "Anatoly Karpov",
+  "event": "Tilburg 1992",
+  "fen": "4rrk1/1p1n1pb1/2ppq1p1/p3p1Bp/P1P1P2P/2NP2P1/1P2QPK1/3R1R2 w - - 0 21",
+  "line": [
+   "Nd5",
+   "Nc5",
+   "Nc7",
+   "Qd7",
+   "Nxe8"
+  ],
+  "tk": 4,
+  "trunc": false,
+  "expl": "21.Nd5! Exploiting the claustrophobic queen on e6. 21...Nc5 Black’s alternatives are no better: 21...cxd5 22.cxd5+- ✓, 21...Rb8 22.Nc7+- ✓ or 21...Rc8 22.Ne7+± ✓. 22.Nc7 Qd7 23.Nxe8± ✓ Karpov saved a draw (42 moves)."
+ },
+ {
+  "id": 159,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Valery Salov",
+  "event": "Linares 1993",
+  "fen": "r3rbk1/1b3Npp/1q1p2n1/2pP4/5R2/1PN3Q1/4P1BP/5R1K w - - 0 33",
+  "line": [
+   "Qxg6",
+   "hxg6",
+   "Rh4"
+  ],
+  "tk": 1,
+  "trunc": true,
+  "expl": "33.Qxg6! 1-0 White was winning anyway, but this is too nice to pass up. 33...hxg6 34.Rh4 And 35.Rh8 mate ✓ is unavoidable."
+ },
+ {
+  "id": 160,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Loek van Wely",
+  "event": "Monte Carlo 1997",
+  "fen": "5nk1/1b1qQpp1/p3p3/3pP1N1/3P3P/1p1B4/1P3PP1/6K1 w - - 0 30",
+  "line": [
+   "Bh7+",
+   "Nxh7",
+   "Qxd7"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "30.Bh7+! Deflecting the knight or king. 30...Nxh7 30...Kh8 31.Qxf8 mate ✓ 31.Qxd7+- ✓"
+ },
+ {
+  "id": 161,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Eric Lobron",
+  "event": "Frankfurt 1997",
+  "fen": "4r2k/3n2bB/2p1NqQ1/2Pp4/5B2/r6P/5PP1/4R1K1 b - - 0 34",
+  "line": [
+   "Rxe6",
+   "Rxe6",
+   "Ra1+",
+   "Kh2",
+   "Qxf4+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34...Rxe6! Clearing the back rank in order to force the king to h2, so the bishop falls with check. 35.Rxe6 Ra1+ 35...Qxf4?! 36.Re8+ Nf8 37.Qh5³ 36.Kh2 Qxf4+-+ ✓ (0-1, 46 moves)"
+ },
+ {
+  "id": 162,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Mikhail Gurevich",
+  "event": "Cap d’Agde 2000",
+  "fen": "2b4k/p3q2p/2p1p3/2PpPpr1/3P3Q/4P2B/3b1B1P/R6K b - - 0 37",
+  "line": [
+   "Bxe3",
+   "Bxe3",
+   "Rg1+",
+   "Rxg1",
+   "Qxh4",
+   "Bg5",
+   "Qe4+",
+   "Bg2",
+   "Qxd4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "37...Bxe3! Using the fact that pins can sometimes become discovered attacks instead. 38.Bxe3?! 38.Bg2 Bxf2 39.Qxf2µ 38...Rg1+ 39.Rxg1 Qxh4 40.Bg5 Qe4+! 41.Bg2 Qxd4 ✓ White has no time to move the bishop from g2, since the e5-pawn is hanging. After 42.Bf6+ Kg8-+ there is no good discovered check (0-1, 50 moves)."
+ },
+ {
+  "id": 163,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Alexei Shirov",
+  "event": "Bastia (rapid) 2003",
+  "fen": "7r/3b1pk1/2p2qp1/8/1P1bNP2/r2B4/3Q2PP/2R2R1K b - - 0 29",
+  "line": [
+   "Rxh2+",
+   "Kxh2",
+   "Qh4#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "29...Rxh2+ White resigned due to: 30.Kxh2 Qh4 mate ✓"
+ },
+ {
+  "id": 164,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Andrei Istratescu",
+  "black": "Anatoly Karpov",
+  "event": "Bucharest (rapid) 2005",
+  "fen": "1r1r4/5ppk/1p5p/2b1Pp1Q/8/q7/3B1PPP/2RR2K1 b - - 0 25",
+  "line": [
+   "Rxd2",
+   "Rxd2",
+   "Qxc1+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25...Rxd2! 26.Rxd2 After the game move 26.Qh4-+ Black has simply won a piece, so White resigned in a couple of moves. 26...Qxc1+-+ ✓"
+ },
+ {
+  "id": 165,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Alexei Shirov",
+  "event": "Tallinn (rapid) 2006",
+  "fen": "4kr2/p1Bbpp2/1p4p1/n6p/2B1P2P/2K2P2/P2R2P1/8 w - - 0 30",
+  "line": [
+   "Bb5",
+   "Bxb5",
+   "Rd8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "30.Bb5! The X-ray mate threat wins the bishop. Black resigned instead of allowing: 30...Bxb5 31.Rd8 mate ✓"
+ },
+ {
+  "id": 166,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Evgenij Agrest",
+  "event": "Tallinn (rapid) 2006",
+  "fen": "2n2k2/2b2pp1/2p1pnp1/2Pp2N1/3P1PP1/3BP2P/3BK3/8 w - - 0 40",
+  "line": [
+   "Bxg6",
+   "Bxf4",
+   "Nxe6+",
+   "Ke7",
+   "Nc7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "40.Bxg6! Bxf4 40...fxg6 41.Nxe6+ Ke7 42.Nxc7+- ✓ 41.exf4 Or 41.Nxf7+-, or 41.Nxe6+ fxe6 42.exf4+-. 41...fxg6 42.Nxe6++- (1-0, 69 moves)"
+ },
+ {
+  "id": 167,
+  "level": "Easy",
+  "champ": "Karpov",
+  "white": "Anatoly Karpov",
+  "black": "Ehsan Ghaem Maghami",
+  "event": "Teheran 2009",
+  "fen": "r5k1/pb1p1Rpq/2n1p1Q1/1p2P3/3P2P1/P7/1P1K4/5R2 w - - 0 26",
+  "line": [
+   "Rf8+",
+   "Rxf8",
+   "Rxf8+",
+   "Kxf8",
+   "Qxh7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "26.Rf8+! Deflection. Worse is 26.Qxh7+ Kxh7 27.Rxd7±. 26...Rxf8 27.Rxf8+ Kxf8 28.Qxh7+- ✓ (1-0, 42 moves)"
+ },
+ {
+  "id": 168,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Garry Kasparov",
+  "black": "Vladimir Antoshin",
+  "event": "Baku 1980",
+  "fen": "1k1r1q1r/2p2ppp/Qp6/3b1N2/8/P5P1/1P3P1P/2R2RK1 w - - 0 22",
+  "line": [
+   "Rxc7",
+   "Qe7",
+   "Qa7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22.Rxc7! 22.Nd4 threatens 23.Nb5 with mate, but Black can defend after 22...Qe7 23.Nb5 c6±. 22...Kxc7 23.Qa7+ ✓ 1-0 With the rook coming to c1, the attack will be deadly."
+ },
+ {
+  "id": 169,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Vladimir Tukmakov",
+  "black": "Garry Kasparov",
+  "event": "Frunze 1981",
+  "fen": "6k1/4qp2/1B4pp/2R1b3/P2Nb3/1P2Q3/r4PPP/6K1 b - - 0 29",
+  "line": [
+   "Qxc5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "29...Qxc5! ✓ The back-rank mate threat means Black has simply won a rook, leaving him easily winning."
+ },
+ {
+  "id": 170,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Garry Kasparov",
+  "black": "Comp Mephisto 68000",
+  "event": "Hamburg (simul) 1985",
+  "fen": "R3n1k1/7p/3prppB/1p2p3/1P2P2Q/7P/5PPK/1q6 w - - 0 36",
+  "line": [
+   "Rxe8+",
+   "Rxe8",
+   "Qxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "36.Rxe8+ Rxe8 Instead Black soon lost after 36...Kf7+-. 37.Qxf6 ✓ White is mating."
+ },
+ {
+  "id": 171,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Lajos Portisch",
+  "black": "Garry Kasparov",
+  "event": "Linares 1990",
+  "fen": "2rr4/pp4kp/6p1/3nNp2/2B5/2n3P1/P2R1PKP/R7 b - - 0 27",
+  "line": [
+   "Ne3+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27...Ne3+ ✓ 0-1 A discovered attack, which could also be executed with 27...Nf4+-+."
+ },
+ {
+  "id": 172,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Garry Kasparov",
+  "black": "Matthias Wahls",
+  "event": "Baden-Baden 1992",
+  "fen": "5rk1/ppr2Npp/2q1Pp2/3n4/8/6Q1/P5PP/3R1R1K w - - 0 32",
+  "line": [
+   "Rxd5",
+   "Qxd5",
+   "Qxc7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32.Rxd5! Qxd5 33.Qxc7+- ✓ 1-0"
+ },
+ {
+  "id": 173,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Garry Kasparov",
+  "black": "Jacek Dubiel",
+  "event": "Katowice (simul) 1993",
+  "fen": "r7/5kpp/2p1pq2/1bP2p2/p4Q2/5BP1/PP3P1P/4R1K1 w - - 0 32",
+  "line": [
+   "Bxc6",
+   "Bxc6",
+   "Qc7+",
+   "Qe7",
+   "Qxc6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32.Bxc6! Bxc6 33.Qc7+ Qe7 34.Qxc6± ✓ White is a pawn up with good winning chances."
+ },
+ {
+  "id": 174,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Yannick Pelletier",
+  "black": "Garry Kasparov",
+  "event": "Zurich 2001",
+  "fen": "8/1p3pkp/pb2p1p1/8/4P2P/1N4P1/P1R1KP2/7r b - - 0 31",
+  "line": [
+   "Bxf2",
+   "Kxf2",
+   "Rh2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31...Bxf2! Winning a second pawn due to: 32.Kxf2 Rh2+-+ ✓"
+ },
+ {
+  "id": 175,
+  "level": "Easy",
+  "champ": "Kasparov",
+  "white": "Garry Kasparov",
+  "black": "Alexei Shirov",
+  "event": "Astana 2001",
+  "fen": "2r5/pp1b4/4p3/3pPk2/5P2/8/1K6/3R2R1 w - - 0 35",
+  "line": [
+   "Rd4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Rd4! ✓ 1-0 Mating. 35.Rg7 is a useless intermediate move that allows Black to defend with 35...Be8 36.Rd4 Bg6±."
+ },
+ {
+  "id": 176,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Ashot Anastasian",
+  "black": "Alexander Khalifman",
+  "event": "Minsk 1986",
+  "fen": "r2r2k1/1p1n1bpp/1pp1pp2/8/Pb1PP1P1/1BNRBP1P/1P3K2/2R5 b - - 0 22",
+  "line": [
+   "Nc5",
+   "dxc5",
+   "Rxd3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22...Nc5! The pin allows this fork. 23.dxc5 Rxd3µ ✓ (0-1, 36 moves)"
+ },
+ {
+  "id": 177,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Jaan Ehlvest",
+  "black": "Alexander Khalifman",
+  "event": "Rakvere 1993",
+  "fen": "8/1R3pbp/4p1k1/5p2/8/2N2P2/1P1r1P1P/4K3 b - - 0 32",
+  "line": [
+   "Rxb2",
+   "Rxb2",
+   "Bxc3+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32...Rxb2 Picking up a pawn with a small tactic gives Black a winning endgame. 33.Rxb2 Instead, White tried to fight with 33.Nb5-+ but in the end it proved fruitless (0-1, 53 moves). 33...Bxc3+-+ ✓"
+ },
+ {
+  "id": 178,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Alexander Khalifman",
+  "black": "Nukhim Rashkovsky",
+  "event": "Moscow 1995",
+  "fen": "5k1r/ppq3b1/8/3Pp2p/3n4/7Q/PP3PPP/3RR1K1 w - - 0 27",
+  "line": [
+   "Rxd4",
+   "exd4",
+   "Qf5+",
+   "Qf7",
+   "Qc8+",
+   "Qe8",
+   "Qxe8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "White is obviously much better, but cleanest is: 27.Rxd4! Black resigned in view of: 27...exd4 28.Qf5+ Qf7 29.Qc8+ Qe8 30.Qxe8 mate ✓"
+ },
+ {
+  "id": 179,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Alexander Khalifman",
+  "black": "Gennadi Sosonko",
+  "event": "St Petersburg 1997",
+  "fen": "r3qn1k/pp3pp1/2b1p2p/4P1BP/2B3Q1/8/PPP3P1/2K1R3 w - - 0 26",
+  "line": [
+   "Bf6",
+   "gxf6",
+   "exf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "26.Bf6! The king is too exposed after: 26...gxf6 27.exf6 ✓"
+ },
+ {
+  "id": 180,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Lenka Ptacnikova",
+  "black": "Alexander Khalifman",
+  "event": "Stockholm 1997",
+  "fen": "3r2k1/1b3p1p/pp4p1/4PqP1/3NpP2/1P2Q2P/P6K/2R5 b - - 0 37",
+  "line": [
+   "Rxd4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "37...Rxd4!-+ ✓ Black wins back the rook on c1, so he has just won a piece, and will break through easily."
+ },
+ {
+  "id": 181,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Alexander Khalifman",
+  "black": "Viktor Kupreichik",
+  "event": "Stockholm 1997",
+  "fen": "4r1rk/p3q2p/3p1n1Q/3P4/Pp1n1P2/3BN2R/1PPK1P2/R7 w - - 0 26",
+  "line": [
+   "Qxf6+",
+   "Qxf6",
+   "Rxh7#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "26.Qxf6+! Other moves take longer to win. 26...Qxf6 27.Rxh7 mate ✓"
+ },
+ {
+  "id": 182,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Alexander Khalifman",
+  "black": "Christian Gabriel",
+  "event": "Bad Wiessee 1998",
+  "fen": "2kr3r/1pq3p1/p1p3Qp/P1n1p3/8/RbN1P1P1/1P2P1BP/5RK1 w - - 0 21",
+  "line": [
+   "Rxb3",
+   "Nxb3",
+   "Qe6+",
+   "Kb8",
+   "Qxb3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "21.Rxb3! Black resigned since 21...Nxb3 22.Qe6+ Kb8 23.Qxb3+- ✓ is winning, although it wouldn’t have hurt to fight on."
+ },
+ {
+  "id": 183,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Roman Slobodjan",
+  "black": "Alexander Khalifman",
+  "event": "Germany 1999",
+  "fen": "2rq1rk1/1p4bp/4p1p1/p2p1bP1/P2N4/2PnB3/QP4BP/R5RK b - - 0 26",
+  "line": [
+   "Qxg5",
+   "Bxg5",
+   "Nf2#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "26...Qxg5! Picking up this pawn increases the advantage considerably. 27.Bxg5 White tried to fight on with 27.Rge1, but resigned a few moves later. 27...Nf2 mate ✓"
+ },
+ {
+  "id": 184,
+  "level": "Easy",
+  "champ": "Khalifman",
+  "white": "Alexander Khalifman",
+  "black": "Ivan Bukavshin",
+  "event": "Moscow 2011",
+  "fen": "2k4r/pp3p2/1np3q1/2Q3p1/3R4/1P2P1P1/P4PB1/6K1 w - - 0 24",
+  "line": [
+   "Bh3+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "24.Bh3+! ✓ 1-0 If the king moves, 25.Qe5+ picks up the rook on h8 (and mates). If the bishop is taken then 25.Qf8+ mates. And finally, anything put in the way will just be taken. Not 24.Rd6? Qb1+ 25.Bf1 Qh7 26.Bg2 Qb1+=."
+ },
+ {
+  "id": 185,
+  "level": "Easy",
+  "champ": "Kramnik",
+  "white": "Vladimir Kramnik",
+  "black": "Dmitry Reinderman",
+  "event": "Wijk aan Zee (blitz) 1999",
+  "fen": "r1b2rk1/p1q2n1p/6p1/2Ppp3/8/2Q2NPP/P4PB1/1R3RK1 w - - 0 24",
+  "line": [
+   "Nxe5",
+   "Nxe5",
+   "Bxd5+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "24.Nxe5! Nxe5 25.Bxd5++- ✓ Winning the rook on a8."
+ },
+ {
+  "id": 186,
+  "level": "Easy",
+  "champ": "Kramnik",
+  "white": "Vladimir Kramnik",
+  "black": "Etienne Bacrot",
+  "event": "Moscow (blitz) 2007",
+  "fen": "1r6/RP5p/P1kp4/2n2p2/8/4PKP1/5P1P/8 w - - 0 38",
+  "line": [
+   "Ra8",
+   "Kc7",
+   "a7",
+   "Rxb7",
+   "Rc8+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38.Ra8! Kc7 38...Nxa6 39.Rxa6+ leaves White with an easily winning endgame. 39.a7 Rxb7 40.Rc8+! ✓ 1-0 The pawn promotes."
+ },
+ {
+  "id": 187,
+  "level": "Easy",
+  "champ": "Kramnik",
+  "white": "Vladimir Kramnik",
+  "black": "Levon Aronian",
+  "event": "Moscow (blitz) 2009",
+  "fen": "r2qk2r/3bb1pp/5p2/1p1Q4/1pNP4/4P3/PB4PP/R4RK1 w - - 0 20",
+  "line": [
+   "Ne5",
+   "Rf8",
+   "Nxd7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "The knight seems to be forced back, but can instead go forward to seemingly protected squares. 20.Ne5! Rf8 (20...fxe5? 21.Qf7 mate) 21.Nxd7!+- ✓ Black can’t take back since it would leave the rook on a8 unprotected (1-0, 23 moves)."
+ },
+ {
+  "id": 188,
+  "level": "Easy",
+  "champ": "Kramnik",
+  "white": "Vladimir Kramnik",
+  "black": "Anish Giri",
+  "event": "Leuven (blitz) 2016",
+  "fen": "r3k1r1/p4p1p/3bpBp1/3p1b2/5P2/3BP2P/PP4P1/1K1R3R w - - 0 20",
+  "line": [
+   "e4",
+   "Bxe4",
+   "Bxe4"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "20.e4! The bishop on d6 becomes exposed. 20...Bxe4 20...dxe4 21.Bb5+ Kf8 22.Rxd6+- ✓ 21.Bxe4+- ✓"
+ },
+ {
+  "id": 189,
+  "level": "Easy",
+  "champ": "Anand",
+  "white": "Viswanathan Anand",
+  "black": "Eric Lobron",
+  "event": "Dortmund 1996",
+  "fen": "4r2k/6b1/8/p2R3p/1pP1p1Nq/8/PP3P1P/3Q3K w - - 0 36",
+  "line": [
+   "Nf6",
+   "Qxf6",
+   "Qxh5+",
+   "Kg8",
+   "Qxe8+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "36.Nf6! 1-0 With winning threats on h5. But not 36.Ne3?! Be5±. 36...Qxf6 36...Bxf6 37.Rxh5++- 37.Qxh5+ Kg8 38.Qxe8++- ✓"
+ },
+ {
+  "id": 190,
+  "level": "Easy",
+  "champ": "Anand",
+  "white": "Viswanathan Anand",
+  "black": "Ruslan Ponomariov",
+  "event": "Mainz 2002",
+  "fen": "2r4k/2q4p/p2bPp2/1p6/6QP/3B4/PPP5/1K4R1 w - - 0 38",
+  "line": [
+   "e7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "38.e7! ✓ 1-0 The only defence against 39.Qg7 mate leaves the rook on c8 undefended."
+ },
+ {
+  "id": 191,
+  "level": "Easy",
+  "champ": "Anand",
+  "white": "Viswanathan Anand",
+  "black": "Pascal Charbonneau",
+  "event": "Calvia (ol) 2004",
+  "fen": "3n4/2p2pk1/3r2p1/6Np/1P1q3P/4QR2/5PP1/6K1 w - - 0 34",
+  "line": [
+   "Rxf7+",
+   "Nxf7",
+   "Ne6+",
+   "Rxe6",
+   "Qxd4+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34.Rxf7+! 1-0 The variation goes: 34...Nxf7 35.Ne6+ Rxe6 36.Qxd4++- ✓"
+ },
+ {
+  "id": 192,
+  "level": "Easy",
+  "champ": "Anand",
+  "white": "Magnus Carlsen",
+  "black": "Viswanathan Anand",
+  "event": "Reykjavik (blitz) 2006",
+  "fen": "r1q2rk1/3bpp1p/3p2p1/3P4/Pnn1P3/2N2NP1/1R1Q1PB1/4R1K1 w - - 0 25",
+  "line": [
+   "Qh6",
+   "f6",
+   "Rxb4"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "25.Qh6! White removes the queen from danger with a mating threat, leaving the knight on b4 to face the gallows. 25...f6 25...Nxb2 26.Ng5+- ✓ with mate. 26.Rxb4+- ✓"
+ },
+ {
+  "id": 193,
+  "level": "Easy",
+  "champ": "Anand",
+  "white": "Roman Skomorokhin",
+  "black": "Viswanathan Anand",
+  "event": "Bastia 2014",
+  "fen": "2r2rk1/p4ppp/1p6/2b5/5Pn1/1Q2PR1P/P5P1/R1B1qBK1 b - - 0 22",
+  "line": [
+   "Nxe3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22...Nxe3! ✓ 22...Bxe3+? 23.Bxe3 wins for White. 23.Rxe3 Other moves are no better: 23.Bxe3 Qxa1-+ or 23...Bxe3+ 24.Qxe3 Qxa1-+. White is so tied up that basically any move wins by eventually bringing one rook into the action. 23...Rfe8 0-1"
+ },
+ {
+  "id": 194,
+  "level": "Easy",
+  "champ": "Anand",
+  "white": "Viswanathan Anand",
+  "black": "Jon Ludvig Hammer",
+  "event": "Stavanger 2015",
+  "fen": "5r1k/2p5/5qp1/1Pb1p2p/4B2P/3P2P1/4QPK1/5R2 w - - 0 34",
+  "line": [
+   "Bxg6",
+   "Qxg6",
+   "Qxe5+",
+   "Kg8",
+   "Qxc5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34.Bxg6! Winning two more pawns, bringing the total to an overwhelming three. 34...Qxg6 35.Qxe5+ Kg8 36.Qxc5 ✓1-0"
+ },
+ {
+  "id": 195,
+  "level": "Easy",
+  "champ": "Ponomariov",
+  "white": "Ruslan Ponomariov",
+  "black": "Stuart Conquest",
+  "event": "Torshavn 2000",
+  "fen": "2kB2r1/p3R3/q1p3r1/bp2Qp2/2PP3p/1P4P1/P4P2/5K2 w - - 0 37",
+  "line": [
+   "Rc7+",
+   "Kb8",
+   "Rxc6+"
+  ],
+  "tk": 3,
+  "trunc": false,
+  "expl": "37.Rc7+! 37.Qxf5+ Kb8 38.Bxa5 Ka8!÷ 37...Kb8 37...Kxd8 38.Qe7 mate ✓ or 37...Bxc7 38.Qxc7 mate ✓. 38.Rxc6+ ✓ 1-0"
+ },
+ {
+  "id": 196,
+  "level": "Easy",
+  "champ": "Ponomariov",
+  "white": "Ruslan Ponomariov",
+  "black": "Evgeny Bareev",
+  "event": "Moscow (4) 2001",
+  "fen": "1r3k2/2p3Rp/2b5/p1Pp2p1/P2B1pq1/2PB2P1/7P/5RK1 w - - 0 34",
+  "line": [
+   "Rxf4+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34.Rxf4+! ✓ 1-0 Winning the queen. 34.Bxh7 keeps the threat of Rxf4+, but Black can fight on with 34...Qh3±. 34.Rxh7 allows 34...Rb2!=."
+ },
+ {
+  "id": 197,
+  "level": "Easy",
+  "champ": "Ponomariov",
+  "white": "Boris Grachev",
+  "black": "Ruslan Ponomariov",
+  "event": "Moscow (blitz) 2010",
+  "fen": "6k1/5rpp/4Qn2/3p4/1q1P4/1p2P2P/6P1/3B1RK1 w - - 0 37",
+  "line": [
+   "Bh5",
+   "g6",
+   "Rxf6"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "37.Bh5! Exploiting all the pins! 37.Rxf6!? gxf6 38.Bh5 Qb7 39.Bxf7+ Qxf7 40.Qb6± gives Black good drawing chances in a queen ending a pawn down. 37...g6 37...Nxh5 38.Qxf7+ ✓ Kh8 39.Qe8+ Qf8 40.Rxf8 mate or 37...Qf8 38.Bxf7++-. 38.Rxf6 ✓ Or 38.Bxg6 hxg6 39.Rxf6+-. In the game, Black resigned in a few moves: 38...Qb7 39.Bd1 b2 40.Qe8+ Kg7 41.Qxf7+ 1-0"
+ },
+ {
+  "id": 198,
+  "level": "Easy",
+  "champ": "Ponomariov",
+  "white": "Ruslan Ponomariov",
+  "black": "Vassily Ivanchuk",
+  "event": "Khanty-Mansiysk (2) 2011",
+  "fen": "6rk/7p/8/1p3R2/pN6/P1n2B1P/4brPK/4R3 b - - 0 37",
+  "line": [
+   "Bxf3",
+   "Rxf3",
+   "Rgxg2+",
+   "Kh1",
+   "Rh2+",
+   "Kg1",
+   "Ne2+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "37...Bxf3! Winning the g2-pawn and an exchange. 37...Rgxg2+ 38.Bxg2 Rxf5 is too kind: 39.Rc1³ 38.Rxf3 Rgxg2+ 39.Kh1 Rh2+ 40.Kg1 Ne2+ ✓ 0-1"
+ },
+ {
+  "id": 199,
+  "level": "Easy",
+  "champ": "Ponomariov",
+  "white": "Ruslan Ponomariov",
+  "black": "Sergei Rublevsky",
+  "event": "Khanty-Mansiysk (blitz) 2013",
+  "fen": "2r3k1/p2b2pp/1pqr4/2p1R3/4P3/P1Q3PP/1P4BK/3R4 w - - 0 31",
+  "line": [
+   "Re7"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "31.Re7!+- ✓ Threatening mate, and both defences end up losing the bishop. 31...Rd4 31...Rg6 32.Rdxd7+- 32.Rxd4 cxd4 33.Qxd4 1-0 Double attack."
+ },
+ {
+  "id": 200,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Dmitry Kaiumov",
+  "event": "Tashkent 1993",
+  "fen": "r3r1k1/p2q1pbp/6p1/3Q2B1/8/5P2/PP4PP/R2R2K1 b - - 0 19",
+  "line": [
+   "Re1+",
+   "Rxe1",
+   "Qxd5"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "19...Re1+! Deflection. 20.Rxe1 20.Kf2 Qxd5 21.Rxd5 Rxa1-+ ✓ 20...Qxd5-+ ✓ 0-1 244 ThThee WWooooddppeecckkeerr MMeetthhoodd"
+ },
+ {
+  "id": 201,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Eduard Grinshpun",
+  "event": "Tashkent 1993",
+  "fen": "3r2k1/pp4qn/3p1ppQ/2pPp3/4P1N1/1P2P2R/1PP3PP/6K1 w - - 0 33",
+  "line": [
+   "Qxh7+",
+   "Qxh7",
+   "Nxf6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "33.Qxh7+ Qxh7 34.Nxf6++- ✓ 1-0 White wins a piece."
+ },
+ {
+  "id": 202,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Andranik Matikozian",
+  "black": "Rustam Kasimdzhanov",
+  "event": "Szeged 1994",
+  "fen": "4r2k/p4rp1/1pb3qp/3NB3/2P1Q2n/1P1R4/1P4PP/4R1K1 b - - 0 29",
+  "line": [
+   "Rxe5",
+   "Qxh4",
+   "Rxe1+",
+   "Qxe1",
+   "Qxd3"
+  ],
+  "tk": 3,
+  "trunc": false,
+  "expl": "29...Rxe5! The white queen is doubly pinned and is needed to protect g2. 30.Qxh4 30.Qxe5 Qxg2 mate ✓ (or 30...Qxd3-+), and 30.Qxg6 Rxe1 mate ✓ (or 30...Nxg6-+). 30...Rxe1+ Or 30...Qxd3-+. 31.Qxe1 Qxd3 ✓ 0-1"
+ },
+ {
+  "id": 203,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Y.M.A. Kalandar Khaled",
+  "event": "Macau 1996",
+  "fen": "2b3k1/r2r1pp1/p3p2p/1pq1P3/4B2Q/2P5/P4PPP/3RR1K1 w - - 0 23",
+  "line": [
+   "Qd8+",
+   "Rxd8",
+   "Rxd8+",
+   "Qf8",
+   "Red1",
+   "Rc7",
+   "Rxf8+"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "23.Qd8+! An X-ray/reloader theme supported by the strongly-placed bishop on e4. 23...Rxd8 23...Qf8 24.Bh7++- ✓ 24.Rxd8+ Qf8 25.Bh7+! Or 25.Red1 Rc7 26.Bh7+±. 25...Kxh7 26.Rxf8± ✓ (1-0, 30 moves)"
+ },
+ {
+  "id": 204,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Mohamad Al Modiahki",
+  "event": "Teheran 1998",
+  "fen": "2r5/R2b1pk1/3q1bpp/1p1Pp3/4P3/3P3P/1Q1NBPP1/6K1 w - - 0 25",
+  "line": [
+   "Rxd7",
+   "Qxd7",
+   "Bg4",
+   "Qd8",
+   "Bxc8",
+   "Qxc8",
+   "Qxb5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25.Rxd7! 1-0 Winning another pawn and exchanging some pieces. Too kind is 25.Bg4 Bxg4 26.hxg4±. 25...Qxd7 26.Bg4 Qd8 27.Bxc8 Qxc8 28.Qxb5+- ✓"
+ },
+ {
+  "id": 205,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Mikhail Golubev",
+  "event": "Germany 2002",
+  "fen": "r6k/7p/1Qp2rpq/p3p3/2B1P3/2B2P1n/P5PK/1R6 w - - 0 37",
+  "line": [
+   "Qb8+",
+   "Rxb8",
+   "Rxb8+",
+   "Kg7",
+   "Rg8#"
+  ],
+  "tk": 3,
+  "trunc": false,
+  "expl": "37.Qb8+! The breathing hole on g7 is not enough, neither is either of the two possible blocks on f8. 37.Bxe5? Ng5+ 38.Kg1 (38.Kg3 Nxe4+ 39.fxe4 Qg5+-+) 38...Nxf3+-+ 37...Rxb8 38.Rxb8+ Kg7 38...Rf8 39.Bxe5+ (39.Rxf8+ Qxf8 40.Bxe5++-) 39...Qg7 40.Rxf8 mate ✓ 38...Qf8 39.Rxf8+ Rxf8 40.Bxe5+ Rf6 41.Bxf6 mate ✓ 39.Rg8 mate ✓"
+ },
+ {
+  "id": 206,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Andrei Volokitin",
+  "event": "Germany 2003",
+  "fen": "6rk/p6n/3p4/2pPb2q/4N3/P2BQPp1/6K1/7R b - - 0 33",
+  "line": [
+   "Qxh1+",
+   "Kxh1",
+   "g2+",
+   "Kg1",
+   "Bd4"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "33...Qxh1+! Forcing a winning endgame. Not 33...Qh2+ 34.Rxh2 gxh2+ 35.Kh1 Rg1+ 36.Qxg1 hxg1=Q+ 37.Kxg1³. 34.Kxh1 g2+ 35.Kg1 Bd4 ✓ With his material advantage and dangerous passed pawn, Black is winning. The game ended swiftly: 36.Qxd4+ cxd4 37.Nxd6 Ng5 0-1"
+ },
+ {
+  "id": 207,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Rustam Kasimdzhanov",
+  "black": "Shakhriyar Mamedyarov",
+  "event": "Baku 2005",
+  "fen": "5rk1/p4qp1/2p4p/1p2Pn2/2pP2Q1/2P4P/P2B3K/5R2 b - - 0 28",
+  "line": [
+   "Ne3",
+   "Bxe3",
+   "Qxf1"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "28...Ne3! 28...b4?!µ 29.Bxe3 29.Rxf7 Nxg4+-+ ✓ 29...Qxf1-+ ✓ (0-1, 34 moves)"
+ },
+ {
+  "id": 208,
+  "level": "Easy",
+  "champ": "Kasimdzhanov",
+  "white": "Sergey Karjakin",
+  "black": "Rustam Kasimdzhanov",
+  "event": "Tashkent 2014",
+  "fen": "1r3qbk/1p2rpp1/p1p2n1p/PnN1NP2/1P2PQ2/3P1B1P/7K/1R4R1 w - - 0 38",
+  "line": [
+   "Ne6",
+   "fxe6",
+   "Ng6+",
+   "Kh7",
+   "Nxf8+"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "38.Ne6!+- White is clearly better after other moves, but this finishes the game. 38...fxe6 The game try 38...g5 is plain hopeless; the game continued 39.Nxf8 (39.fxg6 and other moves are winning as well) 39...gxf4 40.Nfg6+! fxg6 41.Nxg6+ and Black resigned. No better is 38...Qc8 39.Rxg7 ✓ with mate. 39.Ng6+ Kh7 40.Nxf8++- ✓"
+ },
+ {
+  "id": 209,
+  "level": "Easy",
+  "champ": "Topalov",
+  "white": "Jan Timman",
+  "black": "Veselin Topalov",
+  "event": "Sarajevo 1999",
+  "fen": "4r1k1/2BR3p/8/5Rp1/4n1K1/4P1P1/1P2P2P/5r2 b - - 0 36",
+  "line": [
+   "h5+",
+   "Kxh5",
+   "Rxf5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "36...h5+! Deflecting the king from the defence of the rook. 36...Nf6+? 37.Rxf6 Rxf6 and all the pawns make up for the exchange. 37.Kxh5 Rxf5 ✓ 0-1"
+ },
+ {
+  "id": 210,
+  "level": "Easy",
+  "champ": "Topalov",
+  "white": "Veselin Topalov",
+  "black": "Miguel Illescas Cordoba",
+  "event": "Cala Galdana 1999",
+  "fen": "4rrk1/p2pB1pp/2p5/2P1R3/3QN3/Pq2n3/1P4PP/2KR4 w - - 0 22",
+  "line": [
+   "Nf6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "22.Nf6+! ✓ 1-0 Getting rid of the pesky knight on e3 with tempo, leaving White totally winning."
+ },
+ {
+  "id": 211,
+  "level": "Easy",
+  "champ": "Topalov",
+  "white": "Veselin Topalov",
+  "black": "Arkadij Naiditsch",
+  "event": "Dortmund 2005",
+  "fen": "1n3q1k/r2r3p/p3Q3/1p6/8/2P3R1/P4PPP/4R1K1 w - - 0 27",
+  "line": [
+   "Qf6+",
+   "Qxf6",
+   "Re8+",
+   "Qf8",
+   "Rxf8#"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27.Qf6+! Black resigned. 27...Qxf6 28.Re8+ Qf8 29.Rxf8 mate ✓"
+ },
+ {
+  "id": 212,
+  "level": "Easy",
+  "champ": "Topalov",
+  "white": "Gata Kamsky",
+  "black": "Veselin Topalov",
+  "event": "Nice (blindfold) 2009",
+  "fen": "1qr1r1k1/2b2ppp/Bpb1p3/4n3/P7/2N1BP2/1PP3PP/3RR1QK b - - 0 32",
+  "line": [
+   "Nxf3",
+   "gxf3",
+   "Bxf3+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "32...Nxf3! 33.gxf3 Bxf3+ ✓ 0-1 Winning the queen."
+ },
+ {
+  "id": 213,
+  "level": "Easy",
+  "champ": "Carlsen",
+  "white": "Ivan Sokolov",
+  "black": "Magnus Carlsen",
+  "event": "Hoogeveen 2004",
+  "fen": "2rb2k1/5pp1/2p1pn1p/2P5/1N1Pp3/4P1BP/5PP1/1R4K1 w - - 0 33",
+  "line": [
+   "Nxc6",
+   "Rxc6",
+   "Rb8",
+   "Kh7",
+   "Rxd8"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "White wins a pawn by exploiting the potential pin on the eighth rank, either by: 33.Nxc6! Rxc6 34.Rb8 Kh7 35.Rxd8+- ✓ 1-0 Or the almost equally good 33.Ra1, threatening Ra1-a6, so 33...Nd5 34.Nxc6 with the same theme but having given away ...Nf6-d5."
+ },
+ {
+  "id": 214,
+  "level": "Easy",
+  "champ": "Carlsen",
+  "white": "Gata Kamsky",
+  "black": "Magnus Carlsen",
+  "event": "Khanty-Mansiysk (2) 2005",
+  "fen": "5r1k/q3bQpp/2B5/1P2p3/4P3/p1P5/5PPP/5RK1 w - - 0 31",
+  "line": [
+   "b6",
+   "Qxb6",
+   "Qxe7"
+  ],
+  "tk": 2,
+  "trunc": false,
+  "expl": "31.b6! 1-0 The pawn queens after 31...Rxf7 32.bxa7+- ✓ and the threat on the rook leaves White a piece up after 31...Qxb6 32.Qxe7 ✓."
+ },
+ {
+  "id": 215,
+  "level": "Easy",
+  "champ": "Carlsen",
+  "white": "Hannes Stefansson",
+  "black": "Magnus Carlsen",
+  "event": "Reykjavik (blitz) 2006",
+  "fen": "2r3k1/4bpp1/4pn1p/1p6/q1r5/2BR1BP1/PQ2PPKP/3R4 b - - 0 24",
+  "line": [
+   "Rxc3",
+   "Rxc3",
+   "Rxc3",
+   "Qxc3",
+   "Qxd1"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "24...Rxc3 0-1 The rook on d3 is overloaded: 25.Rxc3 Rxc3 26.Qxc3 Qxd1-+ ✓"
+ },
+ {
+  "id": 216,
+  "level": "Easy",
+  "champ": "Carlsen",
+  "white": "Sergey Erenburg",
+  "black": "Magnus Carlsen",
+  "event": "Reykjavik (blitz) 2006",
+  "fen": "4r1k1/5p2/p5pp/P1p2q2/3Nr3/3Q4/5PPP/1RR3K1 b - - 0 34",
+  "line": [
+   "Re1+",
+   "Rxe1",
+   "Rxe1+",
+   "Rxe1",
+   "Qxd3"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "34...Re1+ A discovered attack. 35.Rxe1 Rxe1+ 36.Rxe1 Qxd3-+ ✓"
+ },
+ {
+  "id": 217,
+  "level": "Easy",
+  "champ": "Carlsen",
+  "white": "Goran Todorovic",
+  "black": "Magnus Carlsen",
+  "event": "Internet 2006",
+  "fen": "2r3k1/5p2/p3bBp1/1p5p/4P3/1P4qP/P5P1/1B1RR2K b - - 0 35",
+  "line": [
+   "Bxh3",
+   "gxh3",
+   "Qxh3+",
+   "Kg1",
+   "Qg3+",
+   "Kh1",
+   "Qf3+",
+   "Kg1",
+   "Qxf6"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35...Bxh3! 0-1 Black is up too much material after 36.gxh3 Qxh3+ 37.Kg1 Qg3+ 38.Kh1 Qf3+ 39.Kg1 Qxf6 ✓."
+ },
+ {
+  "id": 218,
+  "level": "Easy",
+  "champ": "Carlsen",
+  "white": "Magnus Carlsen",
+  "black": "Laurent Fressinet",
+  "event": "Cap d’Agde 2006",
+  "fen": "1r5k/6pp/2p1r3/1R1p4/pn1P1q2/3Q1P2/PP3BPP/3R2K1 w - - 0 27",
+  "line": [
+   "Qf5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "27.Qf5! ✓ 1-0 Black is back-rank mated or loses the rook on e6."
+ },
+ {
+  "id": 219,
+  "level": "Easy",
+  "champ": "Method",
+  "white": "Vassily Ivanchuk",
+  "black": "Magnus Carlsen",
+  "event": "Monte Carlo (blindfold) 2011",
+  "fen": "r2r2k1/1bqp1ppp/ppnbpn2/8/2PNP3/P1N1BP2/1P2B1PP/2RQ1R1K w - - 0 14",
+  "line": [
+   "Ndb5"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "14.Ndb5 ✓ 1-0 Winning a pawn, with the bishop pair and d6-square, gives a decisive advantage. Somewhat weaker is winning the b6-pawn with: 14.Ncb5 Qb8 15.Nxd6 Qxd6 16.Nxc6 Qxc6 17.Qd4+-"
+ },
+ {
+  "id": 220,
+  "level": "Easy",
+  "champ": "Method",
+  "white": "Fabiano Caruana",
+  "black": "Magnus Carlsen",
+  "event": "Shamkir 2014",
+  "fen": "2k1r3/p1pbbpp1/1p5p/2pNP3/2P3P1/1P3PBP/P5K1/3R4 w - - 0 25",
+  "line": [
+   "Nxc7",
+   "Kxc7",
+   "e6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "25.Nxc7! Kxc7? Instead the game saw 25...Rd8 26.Nd5± when White had simply won a pawn, also stabilizing the knight on d5. 26.e6++- ✓ White’s rook will penetrate to the seventh rank with devastating effect."
+ },
+ {
+  "id": 221,
+  "level": "Easy",
+  "champ": "Method",
+  "white": "Magnus Carlsen",
+  "black": "Teimour Radjabov",
+  "event": "Wijk aan Zee 2015",
+  "fen": "4r1qk/2p4n/1b3pQB/p1p5/2P1P3/1P1R3P/P5P1/6K1 w - - 0 35",
+  "line": [
+   "Bg7+",
+   "Qxg7",
+   "Qxe8+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "35.Bg7+! Qxg7 36.Qxe8+ ✓ With a winning advantage due to the two pawns, Black’s exposed king and the pawn-like bishop on b6. You don’t have to see any further."
+ },
+ {
+  "id": 222,
+  "level": "Easy",
+  "champ": "Method",
+  "white": "Magnus Carlsen",
+  "black": "Sergey Karjakin",
+  "event": "New York (rapid 4) 2016",
+  "fen": "2R5/4bppk/1p1p4/5R1P/4PQ2/5P2/r4q1P/7K w - - 0 50",
+  "line": [
+   "Qh6+"
+  ],
+  "tk": 1,
+  "trunc": false,
+  "expl": "50.Qh6+ ✓ 1-0 What a way to finish a World Championship! It’s mate in one however Black takes back."
+ }
+]
